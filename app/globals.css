@@ -1,26 +1,171 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* Brand colors */
+  --color-ink: #080c0a;
+  --color-ink-soft: #0d1410;
+  --color-ink-raised: #111a14;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-emerald: #0f5a42;
+  --color-emerald-dark: #0a3d2e;
+  --color-emerald-light: #1a7a5a;
+
+  --color-gold: #c9a03d;
+  --color-gold-light: #e8c068;
+
+  --color-ivory: #f0ede8;
+  --color-muted: #9da79f;
+
+  /* Fonts */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --background: #080c0a;
+  --foreground: #f0ede8;
+
+  --surface: #0d1410;
+  --surface-raised: #111a14;
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-hover: rgba(255, 255, 255, 0.12);
+
+  --emerald-glow: rgba(15, 90, 66, 0.28);
+  --gold-glow: rgba(201, 160, 61, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+  scroll-behavior: smooth;
 }
 
 body {
+  margin: 0;
+  min-height: 100vh;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #c9a03d;
+  color: #080c0a;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid #e8c068;
+  outline-offset: 4px;
+}
+
+/* Shared layout */
+
+.site-container {
+  width: min(100% - 3rem, 72rem);
+  margin-inline: auto;
+}
+
+.section-space {
+  padding-block: clamp(5rem, 9vw, 8rem);
+}
+
+/* Typography */
+
+.eyebrow {
+  color: #c9a03d;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+/* Brand effects */
+
+.gold-text {
+  background: linear-gradient(
+    110deg,
+    #c9a03d 0%,
+    #e8c068 48%,
+    #c9a03d 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hairline {
+  border-color: var(--border-subtle);
+}
+
+.surface {
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.surface-raised {
+  background: var(--surface-raised);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-container {
+    width: min(100% - 2rem, 72rem);
+  }
 }

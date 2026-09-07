@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ProductScreenshot from "@/components/product/ProductScreenshot";
 
 export const metadata: Metadata = {
   title: "JAMB Forge | Structured JAMB Preparation Platform",
   description:
-    "Alfirdaus JAMB Forge helps students prepare for JAMB with structured practice, learning, and progress tracking. Version 2.0 is coming soon.",
+    "Prepare for JAMB with structured questions, full mock examinations, performance tracking, and focused practice. Alfirdaus JAMB Forge Version 2.0 is coming soon.",
   alternates: {
     canonical: "/products/jamb-forge",
   },
@@ -25,27 +26,39 @@ const principles = [
   {
     number: "02",
     title: "Purposeful practice",
-    text: "Use practice as part of a learning process rather than treating every session as an isolated test.",
+    text: "Use questions as part of a learning process rather than treating every session as an isolated test.",
   },
   {
     number: "03",
     title: "Visible progress",
-    text: "Help students understand where they are improving and where more attention may be needed.",
+    text: "Give students a clearer picture of performance, consistency, and areas that may require more attention.",
   },
 ];
 
-const v2Areas = [
-  "A more focused student experience",
-  "Improved practice workflows",
-  "Clearer performance visibility",
-  "Better preparation structure",
+const versionTwoAreas = [
+  {
+    number: "V2.01",
+    title: "A more focused student experience",
+  },
+  {
+    number: "V2.02",
+    title: "Improved practice workflows",
+  },
+  {
+    number: "V2.03",
+    title: "Clearer performance visibility",
+  },
+  {
+    number: "V2.04",
+    title: "Better preparation structure",
+  },
 ];
 
 export default function JambForgePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative min-h-[90vh] overflow-hidden border-b border-white/[0.06] pt-20">
+      <section className="relative min-h-screen overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
           <div className="absolute left-[-12rem] top-[-10rem] size-[36rem] rounded-full bg-emerald/15 blur-[150px]" />
           <div className="absolute right-[-10rem] top-8 size-[32rem] rounded-full bg-gold/[0.08] blur-[150px]" />
@@ -60,8 +73,9 @@ export default function JambForgePage() {
           />
         </div>
 
-        <div className="site-container relative flex min-h-[calc(90vh-5rem)] items-center py-20 md:py-28">
-          <div className="grid w-full items-center gap-16 lg:grid-cols-[1fr_1fr]">
+        <div className="site-container relative flex min-h-[calc(100vh-5rem)] items-center py-20 md:py-28">
+          <div className="grid w-full items-center gap-16 lg:grid-cols-[0.9fr_1.1fr]">
+            {/* Hero copy */}
             <div>
               <div className="mb-7 flex flex-wrap items-center gap-4">
                 <p className="eyebrow">Alfirdaus JAMB Forge</p>
@@ -71,17 +85,18 @@ export default function JambForgePage() {
                 </span>
               </div>
 
-              <h1 className="text-balance text-[clamp(3.2rem,6vw,6rem)] font-light leading-[0.97] tracking-[-0.06em] text-ivory">
+              <h1 className="text-balance text-[clamp(3rem,5.8vw,5.8rem)] font-light leading-[0.98] tracking-[-0.055em] text-ivory">
                 Prepare with purpose.
                 <br />
-                <span className="gold-text">Practice with direction.</span>
+                <span className="gold-text">
+                  Practice with direction.
+                </span>
               </h1>
 
-              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/48 md:text-[1.05rem]">
-                JAMB Forge is a structured preparation platform designed to
-                help students combine practice, learning, and progress
-                awareness instead of simply working through questions without
-                direction.
+              <p className="mt-8 max-w-xl text-base font-light leading-8 text-white/50 md:text-[1.05rem]">
+                JAMB Forge brings structured questions, mock examinations, and
+                performance visibility into a focused preparation experience
+                designed to help students study with greater direction.
               </p>
 
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -93,10 +108,10 @@ export default function JambForgePage() {
                 </Link>
 
                 <a
-                  href="#version-2"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.1] px-6 text-[0.75rem] font-medium text-white/60 transition-colors hover:border-white/20 hover:text-ivory"
+                  href="#inside-forge"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.1] bg-white/[0.02] px-6 text-[0.75rem] font-medium text-white/60 transition-colors hover:border-white/20 hover:text-ivory"
                 >
-                  What&apos;s changing
+                  Explore the product
                   <span className="ml-3 text-gold" aria-hidden="true">
                     ↓
                   </span>
@@ -104,104 +119,30 @@ export default function JambForgePage() {
               </div>
             </div>
 
-            {/* Abstract student dashboard */}
-            <div className="relative hidden lg:block">
+            {/* Real Version 1 interface */}
+            <div className="relative">
               <div
-                className="absolute -inset-12 bg-gold/[0.05] blur-[100px]"
+                className="absolute -inset-16 bg-gold/[0.06] blur-[120px]"
                 aria-hidden="true"
               />
 
-              <div className="relative border border-white/[0.08] bg-[#0a100c]/95 p-3 shadow-2xl shadow-black/40">
-                <div className="flex h-11 items-center justify-between border-b border-white/[0.06] px-4">
-                  <div className="flex items-center gap-2">
-                    <span className="size-2 rounded-full bg-gold" />
-                    <span className="text-[0.58rem] uppercase tracking-[0.15em] text-white/35">
-                      Student preparation
-                    </span>
-                  </div>
+              <div className="relative">
+                <ProductScreenshot
+                  src="/products/jamb-forge/student-dashboard-v1.png"
+                  alt="Alfirdaus JAMB Forge Version 1 student dashboard showing preparation and performance information"
+                  label="JAMB Forge · Version 1 interface"
+                  priority
+                />
 
-                  <span className="text-[0.55rem] text-white/20">
-                    JAMB Forge 2.0
-                  </span>
-                </div>
-
-                <div className="p-6">
-                  <p className="text-[0.55rem] uppercase tracking-[0.16em] text-gold/65">
-                    This week
+                <div className="absolute -bottom-6 -left-5 hidden max-w-xs border border-gold/20 bg-[#0d1510]/95 px-5 py-4 shadow-xl shadow-black/30 backdrop-blur-md md:block">
+                  <p className="text-[0.55rem] font-medium uppercase tracking-[0.14em] text-gold">
+                    Real product
                   </p>
 
-                  <div className="mt-3 flex items-end justify-between">
-                    <div>
-                      <p className="text-2xl font-light text-ivory">
-                        Preparation overview
-                      </p>
-                      <p className="mt-2 text-[0.6rem] text-white/25">
-                        Your learning activity at a glance
-                      </p>
-                    </div>
-
-                    <span className="text-sm text-emerald-light">
-                      On track
-                    </span>
-                  </div>
-
-                  <div className="mt-7 grid grid-cols-3 gap-2">
-                    {[
-                      ["72%", "Accuracy"],
-                      ["180", "Questions"],
-                      ["12h", "Study time"],
-                    ].map(([value, label]) => (
-                      <div
-                        key={label}
-                        className="border border-white/[0.06] bg-white/[0.02] p-4"
-                      >
-                        <p className="text-xl font-light text-white/80">
-                          {value}
-                        </p>
-                        <p className="mt-1 text-[0.52rem] text-white/25">
-                          {label}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-
-                  <div className="mt-3 border border-white/[0.06] bg-white/[0.018] p-5">
-                    <div className="flex items-center justify-between">
-                      <p className="text-[0.62rem] text-white/55">
-                        Subject readiness
-                      </p>
-                      <p className="text-[0.55rem] text-white/25">
-                        Current progress
-                      </p>
-                    </div>
-
-                    <div className="mt-6 space-y-5">
-                      {[
-                        ["English", "82%", "82%"],
-                        ["Mathematics", "74%", "74%"],
-                        ["Physics", "68%", "68%"],
-                        ["Chemistry", "77%", "77%"],
-                      ].map(([subject, score, width]) => (
-                        <div key={subject}>
-                          <div className="mb-2 flex items-center justify-between">
-                            <span className="text-[0.58rem] text-white/40">
-                              {subject}
-                            </span>
-                            <span className="text-[0.56rem] text-gold/80">
-                              {score}
-                            </span>
-                          </div>
-
-                          <div className="h-1 overflow-hidden bg-white/[0.05]">
-                            <div
-                              className="h-full bg-emerald-light"
-                              style={{ width }}
-                            />
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
+                  <p className="mt-2 text-sm font-light leading-6 text-ivory">
+                    Version 1 laid the foundation. Version 2.0 is the next
+                    chapter.
+                  </p>
                 </div>
               </div>
             </div>
@@ -209,7 +150,7 @@ export default function JambForgePage() {
         </div>
       </section>
 
-      {/* Problem */}
+      {/* Challenge */}
       <section className="border-b border-white/[0.06] bg-ink-soft">
         <div className="site-container section-space">
           <div className="grid gap-14 lg:grid-cols-[0.75fr_1.25fr] lg:gap-24">
@@ -224,9 +165,9 @@ export default function JambForgePage() {
 
             <div>
               <p className="max-w-2xl text-base font-light leading-8 text-white/45">
-                Students can have textbooks, past questions, and online
+                Students can have textbooks, past questions, and digital
                 resources and still struggle to prepare consistently. The
-                missing piece is often structure: knowing what to practise,
+                missing piece is often structure: knowing how to practise,
                 understanding performance, and seeing where improvement is
                 needed.
               </p>
@@ -256,8 +197,95 @@ export default function JambForgePage() {
         </div>
       </section>
 
+      {/* Structured Questions */}
+      <section id="inside-forge" className="scroll-mt-24 bg-ink">
+        <div className="site-container section-space">
+          <div className="mb-12 grid gap-8 lg:grid-cols-[0.7fr_1.3fr]">
+            <div>
+              <p className="eyebrow">Structured practice</p>
+            </div>
+
+            <div>
+              <h2 className="max-w-3xl text-[clamp(2.3rem,4.5vw,4.3rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
+                Practice should be part of a system,{" "}
+                <span className="text-white/30">
+                  not a collection of random attempts.
+                </span>
+              </h2>
+
+              <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/40">
+                JAMB Forge Version 1 already provided structured question
+                workflows designed to give students a clearer preparation
+                environment.
+              </p>
+            </div>
+          </div>
+
+          <ProductScreenshot
+            src="/products/jamb-forge/structured-questions.png"
+            alt="Alfirdaus JAMB Forge Version 1 structured question practice interface"
+            label="Structured questions · Version 1"
+          />
+        </div>
+      </section>
+
+      {/* Full Mock */}
+      <section className="border-t border-white/[0.06] bg-ink-soft">
+        <div className="site-container section-space">
+          <div className="grid items-center gap-14 lg:grid-cols-[0.72fr_1.28fr]">
+            <div>
+              <p className="eyebrow">Full mock practice</p>
+
+              <h2 className="mt-5 max-w-lg text-[clamp(2.2rem,4vw,3.8rem)] font-light leading-[1.08] tracking-[-0.04em] text-ivory">
+                Move from practice sessions to a fuller examination experience.
+              </h2>
+
+              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/40">
+                Full mock sessions give students another preparation mode:
+                moving through a broader set of questions in a more complete
+                testing experience.
+              </p>
+            </div>
+
+            <ProductScreenshot
+              src="/products/jamb-forge/full-jamb-mock.png"
+              alt="Alfirdaus JAMB Forge Version 1 full JAMB mock examination interface"
+              label="Full mock · Version 1"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Leaderboard */}
+      <section className="border-t border-white/[0.06] bg-ink">
+        <div className="site-container section-space">
+          <div className="mb-12 max-w-3xl">
+            <p className="eyebrow">Progress & motivation</p>
+
+            <h2 className="mt-5 text-[clamp(2.3rem,4.5vw,4.2rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
+              Preparation can also create{" "}
+              <span className="text-white/30">healthy motivation.</span>
+            </h2>
+
+            <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/40">
+              Version 1 included leaderboard functionality that allowed
+              performance to become visible within the learning experience.
+            </p>
+          </div>
+
+          <ProductScreenshot
+            src="/products/jamb-forge/leaderboard.png"
+            alt="Alfirdaus JAMB Forge Version 1 student leaderboard interface"
+            label="Leaderboard · Version 1"
+          />
+        </div>
+      </section>
+
       {/* Version 2 */}
-      <section id="version-2" className="scroll-mt-24 bg-ink">
+      <section
+        id="version-2"
+        className="scroll-mt-24 border-y border-white/[0.06] bg-emerald-dark/20"
+      >
         <div className="site-container section-space">
           <div className="grid gap-16 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
@@ -270,27 +298,31 @@ export default function JambForgePage() {
               </h2>
 
               <p className="mt-7 max-w-lg text-sm font-light leading-7 text-white/40">
-                Version 2.0 is being upgraded around a more deliberate
-                preparation experience. We&apos;ll publish the final feature
-                set when the release is ready rather than promise functionality
-                before it ships.
+                The interfaces above show real functionality from Version 1.
+                Version 2.0 is being upgraded around a more deliberate,
+                refined preparation experience.
+              </p>
+
+              <p className="mt-4 max-w-lg text-sm font-light leading-7 text-white/30">
+                We&apos;ll publish the complete Version 2.0 feature set and new
+                interface when the release is ready.
               </p>
             </div>
 
             <div className="grid border-t border-white/[0.07] sm:grid-cols-2">
-              {v2Areas.map((item, index) => (
+              {versionTwoAreas.map((item, index) => (
                 <article
-                  key={item}
+                  key={item.number}
                   className={`min-h-52 border-b border-white/[0.07] p-7 ${
                     index % 2 === 0 ? "sm:border-r" : ""
                   }`}
                 >
                   <span className="font-mono text-[0.6rem] text-gold/45">
-                    V2.{index + 1}
+                    {item.number}
                   </span>
 
                   <h3 className="mt-10 max-w-xs text-lg font-medium leading-7 text-ivory">
-                    {item}
+                    {item.title}
                   </h3>
                 </article>
               ))}
@@ -299,8 +331,8 @@ export default function JambForgePage() {
         </div>
       </section>
 
-      {/* Product philosophy */}
-      <section className="border-y border-white/[0.06] bg-emerald-dark/20">
+      {/* Philosophy */}
+      <section className="bg-ink-soft">
         <div className="site-container py-20 md:py-28">
           <div className="max-w-4xl">
             <p className="eyebrow">The idea behind Forge</p>
@@ -312,15 +344,15 @@ export default function JambForgePage() {
 
             <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/40">
               Good preparation also means understanding patterns, identifying
-              weak areas, and building consistency over time. JAMB Forge is
-              being developed around that principle.
+              weak areas, building consistency, and approaching practice with
+              greater direction.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Release CTA */}
-      <section className="bg-ink-soft">
+      {/* CTA */}
+      <section className="border-t border-white/[0.06] bg-ink">
         <div className="site-container py-20 md:py-24">
           <div className="grid items-center gap-8 lg:grid-cols-[1fr_auto]">
             <div>
@@ -329,6 +361,11 @@ export default function JambForgePage() {
               <h2 className="mt-4 max-w-2xl text-3xl font-light tracking-[-0.04em] text-ivory md:text-4xl">
                 Be among the first to know when the new Forge goes live.
               </h2>
+
+              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/38">
+                Register your interest and we&apos;ll have a clear place to
+                direct students and institutions when Version 2.0 is ready.
+              </p>
             </div>
 
             <Link
@@ -344,7 +381,7 @@ export default function JambForgePage() {
 
           <p className="mt-12 border-t border-white/[0.06] pt-5 text-[0.58rem] leading-5 text-white/22">
             JAMB Forge is an independent educational preparation product by
-            Alfirdaus Technologies Limited and is not affiliated with or
+            Alfirdaus Technologies Limited. It is not affiliated with or
             endorsed by the Joint Admissions and Matriculation Board (JAMB).
           </p>
         </div>

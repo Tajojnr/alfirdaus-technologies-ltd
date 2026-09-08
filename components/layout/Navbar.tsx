@@ -10,7 +10,6 @@ const navigation = [
   { label: "Solutions", href: "/solutions" },
   { label: "Hifz", href: "/products/hifz" },
   { label: "Our Story", href: "/our-story" },
-  { label: "Resources", href: "/resources" },
 ];
 
 export default function Navbar() {

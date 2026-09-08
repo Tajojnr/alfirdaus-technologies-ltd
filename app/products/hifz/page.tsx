@@ -1,6 +1,22 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ProductScreenshot from "@/components/product/ProductScreenshot";
+import JsonLd from "@/components/seo/JsonLd";
+
+const hifzSoftwareSchema = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://alfirdaus.com.ng/products/hifz#software",
+  name: "Alfirdaus Hifz",
+  url: "https://alfirdaus.com.ng/products/hifz",
+  description:
+    "A Hifz management system for tracking Qur'an memorization, Murajaah, student progress, missed targets, history, and reporting.",
+  applicationCategory: "EducationalApplication",
+  operatingSystem: "Web",
+  publisher: {
+    "@id": "https://alfirdaus.com.ng/#organization",
+  },
+};
 
 export const metadata: Metadata = {
   title: "Hifz Management System for Islamic Schools",
@@ -47,6 +63,7 @@ const capabilities = [
 export default function HifzPage() {
   return (
     <>
+      <JsonLd data={hifzSoftwareSchema} />
       {/* Hero */}
       <section className="relative min-h-screen overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">

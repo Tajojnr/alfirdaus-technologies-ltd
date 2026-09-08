@@ -13,7 +13,6 @@ const solutions = [
 const company = [
   { label: "Our Story", href: "/our-story" },
   { label: "Solutions", href: "/solutions" },
-  { label: "Resources", href: "/resources" },
   { label: "Contact", href: "/contact" },
 ];
 

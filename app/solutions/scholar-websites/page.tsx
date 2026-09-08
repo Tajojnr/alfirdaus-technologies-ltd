@@ -1,6 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ProductScreenshot from "@/components/product/ProductScreenshot";
+import JsonLd from "@/components/seo/JsonLd";
+
+const scholarWebsiteServiceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://alfirdaus.com.ng/solutions/scholar-websites#service",
+  name: "Website Design for Scholars, Professors and Educators",
+  url: "https://alfirdaus.com.ng/solutions/scholar-websites",
+  description:
+    "Professional websites for scholars, professors, researchers, authors, and educators to organize books, publications, research, lectures, articles, and academic work.",
+  provider: {
+    "@id": "https://alfirdaus.com.ng/#organization",
+  },
+};
 
 export const metadata: Metadata = {
   title: "Websites for Islamic Scholars, Professors & Educators",
@@ -85,6 +99,7 @@ const approach = [
 export default function ScholarWebsitesPage() {
   return (
     <>
+      <JsonLd data={scholarWebsiteServiceSchema} />
       {/* Hero */}
       <section className="relative min-h-[88vh] overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">

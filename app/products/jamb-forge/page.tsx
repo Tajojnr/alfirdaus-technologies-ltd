@@ -1,6 +1,22 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ProductScreenshot from "@/components/product/ProductScreenshot";
+import JsonLd from "@/components/seo/JsonLd";
+
+const jambForgeSoftwareSchema = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://alfirdaus.com.ng/products/jamb-forge#software",
+  name: "Alfirdaus JAMB Forge",
+  url: "https://alfirdaus.com.ng/products/jamb-forge",
+  description:
+    "An independent educational preparation platform with structured question practice, mock examinations, and performance visibility for students preparing for JAMB.",
+  applicationCategory: "EducationalApplication",
+  operatingSystem: "Web",
+  publisher: {
+    "@id": "https://alfirdaus.com.ng/#organization",
+  },
+};
 
 export const metadata: Metadata = {
   title: "JAMB Forge | Structured JAMB Preparation Platform",
@@ -57,6 +73,7 @@ const versionTwoAreas = [
 export default function JambForgePage() {
   return (
     <>
+      <JsonLd data={jambForgeSoftwareSchema} />
       {/* Hero */}
       <section className="relative min-h-screen overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">

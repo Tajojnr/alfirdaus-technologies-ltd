@@ -1,5 +1,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "@/components/seo/JsonLd";
+
+const customSoftwareServiceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://alfirdaus.com.ng/solutions/custom-software#service",
+  name: "Custom Software Development for Islamic Schools and Institutions",
+  url: "https://alfirdaus.com.ng/solutions/custom-software",
+  description:
+    "Custom software designed around the workflows, records, administration, and operational requirements of Islamic schools and educational institutions.",
+  provider: {
+    "@id": "https://alfirdaus.com.ng/#organization",
+  },
+  areaServed: {
+    "@type": "Country",
+    name: "Nigeria",
+  },
+};
 
 export const metadata: Metadata = {
   title: "Custom Software for Islamic Schools & Institutions",
@@ -85,6 +103,7 @@ const process = [
 export default function CustomSoftwarePage() {
   return (
     <>
+      <JsonLd data={customSoftwareServiceSchema} />
       {/* Hero */}
       <section className="relative min-h-[88vh] overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">

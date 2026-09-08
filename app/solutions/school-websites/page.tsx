@@ -1,5 +1,24 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "@/components/seo/JsonLd";
+import Image from "next/image";
+
+const schoolWebsiteServiceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://alfirdaus.com.ng/solutions/school-websites#service",
+  name: "Islamic School Website Design and Development",
+  url: "https://alfirdaus.com.ng/solutions/school-websites",
+  description:
+    "Professional website design and development for Islamic schools, including Qur'an programmes, academics, admissions, school identity, and parent information.",
+  provider: {
+    "@id": "https://alfirdaus.com.ng/#organization",
+  },
+  areaServed: {
+    "@type": "Country",
+    name: "Nigeria",
+  },
+};
 
 export const metadata: Metadata = {
   title: "Islamic School Website Design & Development",
@@ -52,6 +71,7 @@ const websiteAreas = [
 export default function SchoolWebsitesPage() {
   return (
     <>
+      <JsonLd data={schoolWebsiteServiceSchema} />
       {/* Hero */}
       <section className="relative min-h-[88vh] overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
@@ -197,61 +217,64 @@ export default function SchoolWebsitesPage() {
           </div>
 
           <a
-            href="https://elka.com.ng"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group relative block overflow-hidden border border-white/[0.08] bg-[#0b120e] transition-colors duration-300 hover:border-gold/25"
-          >
-            <div
-              className="pointer-events-none absolute right-[-10rem] top-[-12rem] size-[34rem] rounded-full bg-emerald/12 blur-[130px]"
-              aria-hidden="true"
-            />
+  href="https://elka.com.ng"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="group block"
+  aria-label="Visit the live EL-KA website in a new tab"
+>
+  <div className="relative overflow-hidden border border-white/[0.08] bg-[#0b120e] transition-colors duration-300 group-hover:border-gold/25">
+    {/* Actual website screenshot */}
+    <div className="relative aspect-[16/9] overflow-hidden border-b border-white/[0.07]">
+      <Image
+        src="/portfolio/elka/elka-website-homepage.png"
+        alt="EL-KA website designed and developed by Alfirdaus Technologies"
+        fill
+        sizes="(max-width: 1152px) 100vw, 1152px"
+        className="object-cover object-top transition-transform duration-700 group-hover:scale-[1.01]"
+      />
 
-            <div className="relative grid min-h-[24rem] lg:grid-cols-[1fr_0.7fr]">
-              <div className="flex flex-col justify-between p-8 md:p-12">
-                <div>
-                  <div className="flex items-center gap-3">
-                    <span className="size-2 rounded-full bg-emerald-light shadow-[0_0_18px_rgba(26,122,90,.55)]" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#080c0a]/35 via-transparent to-transparent" />
 
-                    <span className="text-[0.6rem] font-medium uppercase tracking-[0.15em] text-white/30">
-                      Live at elka.com.ng
-                    </span>
-                  </div>
+      <div className="absolute left-5 top-5 flex items-center gap-2 rounded-full border border-white/10 bg-ink/80 px-3 py-2 backdrop-blur-md">
+        <span className="size-1.5 rounded-full bg-emerald-light shadow-[0_0_12px_rgba(26,122,90,.7)]" />
 
-                  <h3 className="mt-8 text-[clamp(2.5rem,5vw,4.8rem)] font-light tracking-[-0.05em] text-ivory">
-                    EL-KANEMI COLLAGE OF ISLAMIC THEOLOGY
-                  </h3>
+        <span className="text-[0.52rem] font-medium uppercase tracking-[0.14em] text-white/60">
+          Live at elka.com.ng
+        </span>
+      </div>
+    </div>
 
-                  <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/40">
-                    A live web project by Alfirdaus Technologies. Visit the
-                    website directly to explore the finished experience.
-                  </p>
-                </div>
+    {/* Project information */}
+    <div className="flex flex-col justify-between gap-6 p-6 md:flex-row md:items-center md:p-8">
+      <div>
+        <p className="text-[0.58rem] font-medium uppercase tracking-[0.15em] text-gold/65">
+          Islamic school website
+        </p>
 
-                <span className="mt-12 inline-flex items-center gap-3 text-[0.7rem] font-medium uppercase tracking-[0.13em] text-gold">
-                  Visit live website
-                  <span
-                    className="transition-transform duration-200 group-hover:translate-x-1"
-                    aria-hidden="true"
-                  >
-                    ↗
-                  </span>
-                </span>
-              </div>
+        <h3 className="mt-3 text-2xl font-light tracking-[-0.035em] text-ivory md:text-3xl">
+          EL-KA
+        </h3>
 
-              <div className="relative hidden border-l border-white/[0.06] lg:flex lg:items-center lg:justify-center">
-                <div className="relative flex size-48 items-center justify-center border border-white/[0.07]">
-                  <div className="absolute inset-5 border border-white/[0.05]" />
-                  <span className="text-5xl font-light tracking-[-0.06em] text-gold">
-                    EL
-                  </span>
-                  <span className="ml-1 text-5xl font-light tracking-[-0.06em] text-white/50">
-                    KA
-                  </span>
-                </div>
-              </div>
-            </div>
-          </a>
+        <p className="mt-3 max-w-xl text-sm font-light leading-7 text-white/38">
+          A live website project by Alfirdaus Technologies. Explore the
+          finished experience directly on the school&apos;s domain.
+        </p>
+      </div>
+
+      <span className="inline-flex shrink-0 items-center gap-3 text-[0.68rem] font-medium uppercase tracking-[0.13em] text-gold">
+        Visit live website
+
+        <span
+          className="transition-transform duration-200 group-hover:translate-x-1"
+          aria-hidden="true"
+        >
+          ↗
+        </span>
+      </span>
+    </div>
+  </div>
+</a>
 
           <p className="mt-5 text-[0.6rem] leading-5 text-white/22">
             External link. The live site opens in a new browser tab.

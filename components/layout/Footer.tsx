@@ -116,25 +116,25 @@ export default function Footer() {
                   Alfirdaus
                 </span>
 
-                <span className="mt-0.5 text-[0.52rem] font-medium uppercase tracking-[0.2em] text-gold/70">
+                <span className="mt-0.5 text-[0.52rem] font-medium uppercase tracking-[0.2em] text-gold">
                   Technologies
                 </span>
               </span>
             </Link>
 
-            <p className="mt-6 max-w-sm text-sm font-light leading-7 text-white/35">
+            <p className="mt-6 max-w-sm text-sm font-light leading-7 text-white/65">
               Practical technology built around the real needs of Islamic
               schools, educators, students, and scholars.
             </p>
 
-            <p className="mt-7 text-[0.62rem] font-medium uppercase tracking-[0.14em] text-white/20">
+            <p className="mt-7 text-[0.64rem] font-medium uppercase tracking-[0.14em] text-white/55">
               Technology built for Islamic education.
             </p>
           </div>
 
           {/* Solutions */}
           <div>
-            <p className="text-[0.6rem] font-medium uppercase tracking-[0.16em] text-gold/65">
+            <p className="text-[0.62rem] font-medium uppercase tracking-[0.16em] text-gold">
               Solutions
             </p>
 
@@ -146,7 +146,7 @@ export default function Footer() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="w-fit text-[0.76rem] font-light text-white/38 transition-colors hover:text-ivory"
+                  className="w-fit text-[0.78rem] font-light text-white/65 transition-colors hover:text-ivory"
                 >
                   {item.label}
                 </Link>
@@ -154,9 +154,9 @@ export default function Footer() {
             </nav>
           </div>
 
-          {/* Company and socials */}
+          {/* Company */}
           <div>
-            <p className="text-[0.6rem] font-medium uppercase tracking-[0.16em] text-gold/65">
+            <p className="text-[0.62rem] font-medium uppercase tracking-[0.16em] text-gold">
               Company
             </p>
 
@@ -168,14 +168,14 @@ export default function Footer() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="w-fit text-[0.76rem] font-light text-white/38 transition-colors hover:text-ivory"
+                  className="w-fit text-[0.78rem] font-light text-white/65 transition-colors hover:text-ivory"
                 >
                   {item.label}
                 </Link>
               ))}
             </nav>
 
-            <p className="mt-9 text-[0.58rem] font-medium uppercase tracking-[0.16em] text-white/22">
+            <p className="mt-9 text-[0.62rem] font-medium uppercase tracking-[0.16em] text-white/55">
               Follow Alfirdaus
             </p>
 
@@ -191,7 +191,7 @@ export default function Footer() {
                     rel="noopener noreferrer"
                     aria-label={`Alfirdaus Technologies on ${item.label}`}
                     title={item.label}
-                    className="group flex size-10 items-center justify-center rounded-full border border-gold/15 bg-gold/[0.035] text-gold/65 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/40 hover:bg-gold/[0.09] hover:text-gold-light hover:shadow-[0_8px_24px_rgba(201,160,61,0.08)]"
+                    className="group flex size-10 items-center justify-center rounded-full border border-gold/30 bg-gold/[0.05] text-gold transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/60 hover:bg-gold/[0.1] hover:text-gold-light hover:shadow-[0_8px_24px_rgba(201,160,61,0.08)]"
                   >
                     <Icon />
                   </a>
@@ -202,8 +202,8 @@ export default function Footer() {
         </div>
 
         {/* Corporate line */}
-        <div className="border-t border-white/[0.06] py-7">
-          <div className="flex flex-col gap-5 text-[0.6rem] leading-5 text-white/20 lg:flex-row lg:items-center lg:justify-between">
+        <div className="border-t border-white/[0.08] py-7">
+          <div className="flex flex-col gap-5 text-[0.65rem] leading-5 text-white/60 lg:flex-row lg:items-center lg:justify-between">
             <div>
               <p>
                 © {new Date().getFullYear()} Alfirdaus Technologies Limited.
@@ -218,21 +218,21 @@ export default function Footer() {
             <div className="flex flex-wrap gap-x-5 gap-y-2">
               <Link
                 href="/privacy"
-                className="transition-colors hover:text-white/50"
+                className="transition-colors hover:text-ivory"
               >
                 Privacy
               </Link>
 
               <Link
                 href="/terms"
-                className="transition-colors hover:text-white/50"
+                className="transition-colors hover:text-ivory"
               >
                 Terms
               </Link>
 
               <Link
                 href="/contact"
-                className="transition-colors hover:text-white/50"
+                className="transition-colors hover:text-ivory"
               >
                 Contact
               </Link>

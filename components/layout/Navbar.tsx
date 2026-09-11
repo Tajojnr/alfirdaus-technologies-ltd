@@ -48,7 +48,7 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "border-b border-white/[0.06] bg-ink/85 shadow-[0_8px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl"
+          ? "border-b border-white/[0.08] bg-ink/90 shadow-[0_8px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl"
           : "bg-transparent"
       }`}
     >
@@ -80,7 +80,7 @@ export default function Navbar() {
               Alfirdaus
             </span>
 
-            <span className="mt-0.5 text-[0.52rem] font-medium uppercase tracking-[0.2em] text-gold/70">
+            <span className="mt-0.5 text-[0.52rem] font-medium uppercase tracking-[0.2em] text-gold">
               Technologies
             </span>
           </span>
@@ -89,7 +89,7 @@ export default function Navbar() {
         {/* Desktop navigation */}
         <nav
           aria-label="Main navigation"
-          className="absolute left-1/2 hidden -translate-x-1/2 items-center rounded-full border border-white/[0.08] bg-white/[0.035] p-1 shadow-[0_8px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl lg:flex"
+          className="absolute left-1/2 hidden -translate-x-1/2 items-center rounded-full border border-white/[0.1] bg-white/[0.04] p-1 shadow-[0_8px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl lg:flex"
         >
           {navigation.map((item) => {
             const active = isActive(item.href);
@@ -101,8 +101,8 @@ export default function Navbar() {
                 aria-current={active ? "page" : undefined}
                 className={`relative rounded-full px-4 py-2 text-[0.72rem] font-medium transition-all duration-200 ${
                   active
-                    ? "bg-white/[0.09] text-ivory shadow-[inset_0_0_0_1px_rgba(255,255,255,0.05)]"
-                    : "text-white/45 hover:bg-white/[0.045] hover:text-white/80"
+                    ? "bg-white/[0.1] text-ivory shadow-[inset_0_0_0_1px_rgba(255,255,255,0.06)]"
+                    : "text-white/70 hover:bg-white/[0.055] hover:text-ivory"
                 }`}
               >
                 {item.label}
@@ -115,14 +115,14 @@ export default function Navbar() {
         <div className="hidden shrink-0 items-center gap-3 lg:flex">
           <Link
             href="/contact"
-            className="rounded-full border border-white/[0.09] px-4 py-2.5 text-[0.7rem] font-medium text-white/55 transition-all duration-200 hover:border-white/20 hover:bg-white/[0.04] hover:text-ivory"
+            className="rounded-full border border-white/[0.12] px-4 py-2.5 text-[0.7rem] font-medium text-white/75 transition-all duration-200 hover:border-white/25 hover:bg-white/[0.05] hover:text-ivory"
           >
             Contact
           </Link>
 
           <Link
             href="/contact"
-            className="rounded-full border border-gold bg-gold px-5 py-2.5 text-[0.7rem] font-semibold text-ink shadow-[0_8px_30px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-gold-light hover:bg-gold-light hover:shadow-[0_8px_32px_rgba(201,160,61,0.16)]"
+            className="rounded-full border border-gold bg-gold px-5 py-2.5 text-[0.7rem] font-semibold text-black shadow-[0_8px_30px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-gold-light hover:bg-gold-light hover:shadow-[0_8px_32px_rgba(201,160,61,0.16)]"
           >
             Tell us your challenge
           </Link>
@@ -132,7 +132,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setMenuOpen((open) => !open)}
-          className="relative flex size-10 items-center justify-center rounded-full border border-white/[0.1] bg-white/[0.025] text-ivory transition-colors hover:bg-white/[0.05] lg:hidden"
+          className="relative flex size-10 items-center justify-center rounded-full border border-white/[0.15] bg-white/[0.04] text-ivory transition-colors hover:bg-white/[0.08] lg:hidden"
           aria-label={
             menuOpen ? "Close navigation menu" : "Open navigation menu"
           }
@@ -158,7 +158,7 @@ export default function Navbar() {
       {/* Mobile navigation */}
       <div
         id="mobile-navigation"
-        className={`overflow-hidden border-t border-white/[0.06] bg-ink/95 backdrop-blur-2xl transition-[max-height,opacity] duration-300 lg:hidden ${
+        className={`overflow-hidden border-t border-white/[0.08] bg-ink/95 backdrop-blur-2xl transition-[max-height,opacity] duration-300 lg:hidden ${
           menuOpen
             ? "max-h-[34rem] opacity-100"
             : "pointer-events-none max-h-0 opacity-0"
@@ -175,16 +175,16 @@ export default function Navbar() {
                   href={item.href}
                   onClick={closeMenu}
                   aria-current={active ? "page" : undefined}
-                  className={`flex items-center justify-between border-b border-white/[0.06] py-4 text-sm transition-colors ${
+                  className={`flex items-center justify-between border-b border-white/[0.08] py-4 text-sm transition-colors ${
                     active
                       ? "text-gold"
-                      : "text-white/60 hover:text-ivory"
+                      : "text-white/75 hover:text-ivory"
                   }`}
                 >
                   <span>{item.label}</span>
 
                   <span
-                    className={active ? "text-gold" : "text-white/20"}
+                    className={active ? "text-gold" : "text-white/60"}
                     aria-hidden="true"
                   >
                     →
@@ -198,7 +198,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={closeMenu}
-              className="flex min-h-12 items-center justify-center rounded-full border border-white/[0.1] px-5 text-[0.75rem] font-medium text-white/65"
+              className="flex min-h-12 items-center justify-center rounded-full border border-white/[0.15] px-5 text-[0.75rem] font-medium text-white/80 transition-colors hover:border-white/25 hover:text-ivory"
             >
               Contact
             </Link>
@@ -206,7 +206,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={closeMenu}
-              className="flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-5 text-[0.75rem] font-semibold text-ink transition-colors hover:border-gold-light hover:bg-gold-light"
+              className="flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-5 text-[0.75rem] font-semibold text-black transition-colors hover:border-gold-light hover:bg-gold-light"
             >
               Tell us your challenge
             </Link>

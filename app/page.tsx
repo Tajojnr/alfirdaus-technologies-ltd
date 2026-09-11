@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative min-h-screen overflow-hidden border-b border-white/[0.06]">
+      <section className="relative min-h-screen overflow-hidden border-b border-white/[0.08]">
         {/* Cinematic background */}
         <div
           className="pointer-events-none absolute inset-0 overflow-hidden"
@@ -52,7 +52,7 @@ export default function Home() {
 
         <div className="site-container relative flex min-h-screen items-center pb-16 pt-28">
           <div className="grid w-full items-center gap-16 lg:grid-cols-[0.92fr_1.08fr]">
-            {/* Copy */}
+            {/* Hero copy */}
             <div className="max-w-3xl">
               <p className="eyebrow mb-6">
                 Built from inside Islamic education
@@ -63,7 +63,7 @@ export default function Home() {
                 <span className="gold-text">Islamic education.</span>
               </h1>
 
-              <p className="text-pretty mt-7 max-w-2xl text-[1rem] font-light leading-8 text-white/60 md:text-[1.08rem]">
+              <p className="text-pretty mt-7 max-w-2xl text-[1rem] font-light leading-8 text-white/75 md:text-[1.08rem]">
                 Alfirdaus builds practical technology around the real
                 challenges of Islamic schools — from Qur&apos;an memorization
                 and administration to teacher recruitment, student preparation,
@@ -73,14 +73,14 @@ export default function Home() {
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <Link
                   href="/solutions"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-6 text-[0.78rem] font-semibold text-ink shadow-[0_10px_35px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-gold-light hover:bg-gold-light hover:shadow-[0_10px_40px_rgba(201,160,61,0.14)]"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-6 text-[0.78rem] font-semibold text-black shadow-[0_10px_35px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-gold-light hover:bg-gold-light hover:shadow-[0_10px_40px_rgba(201,160,61,0.14)]"
                 >
                   Explore our solutions
                 </Link>
 
                 <Link
                   href="/contact"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.12] bg-black/10 px-6 text-[0.78rem] font-medium text-ivory backdrop-blur-md transition-colors duration-200 hover:border-white/25 hover:bg-white/[0.05]"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.16] bg-black/15 px-6 text-[0.78rem] font-medium text-ivory backdrop-blur-md transition-colors duration-200 hover:border-white/30 hover:bg-white/[0.07]"
                 >
                   Tell us your challenge
 
@@ -90,13 +90,13 @@ export default function Home() {
                 </Link>
               </div>
 
-              <div className="mt-12 flex items-center gap-4 border-t border-white/[0.08] pt-6">
+              <div className="mt-12 flex items-center gap-4 border-t border-white/[0.1] pt-6">
                 <span
                   className="h-px w-8 bg-emerald-light"
                   aria-hidden="true"
                 />
 
-                <p className="text-[0.67rem] font-medium uppercase tracking-[0.13em] text-white/32">
+                <p className="text-[0.67rem] font-medium uppercase tracking-[0.13em] text-white/60">
                   Designed in Nigeria · Built from real educational experience
                 </p>
               </div>
@@ -110,16 +110,16 @@ export default function Home() {
               />
 
               <div className="relative">
-                <div className="overflow-hidden border border-white/[0.1] bg-[#0b110d] shadow-[0_35px_100px_rgba(0,0,0,0.55)]">
+                <div className="overflow-hidden border border-white/[0.12] bg-[#0b110d] shadow-[0_35px_100px_rgba(0,0,0,0.55)]">
                   {/* Browser frame */}
-                  <div className="flex h-11 items-center justify-between border-b border-white/[0.06] bg-[#0b110d]/95 px-4 backdrop-blur-xl">
+                  <div className="flex h-11 items-center justify-between border-b border-white/[0.08] bg-[#0b110d]/95 px-4 backdrop-blur-xl">
                     <div className="flex items-center gap-1.5" aria-hidden="true">
+                      <span className="size-1.5 rounded-full bg-white/20" />
                       <span className="size-1.5 rounded-full bg-white/15" />
                       <span className="size-1.5 rounded-full bg-white/10" />
-                      <span className="size-1.5 rounded-full bg-white/[0.07]" />
                     </div>
 
-                    <span className="text-[0.54rem] font-medium uppercase tracking-[0.16em] text-white/25">
+                    <span className="text-[0.54rem] font-medium uppercase tracking-[0.16em] text-white/55">
                       Alfirdaus Hifz · Version 2.0
                     </span>
 
@@ -139,7 +139,7 @@ export default function Home() {
                 </div>
 
                 {/* Hifz badge */}
-                <div className="absolute -bottom-6 -left-6 border border-gold/20 bg-[#0c140f]/95 px-5 py-4 shadow-xl shadow-black/40 backdrop-blur-xl">
+                <div className="absolute -bottom-6 -left-6 border border-gold/30 bg-[#0c140f]/95 px-5 py-4 shadow-xl shadow-black/40 backdrop-blur-xl">
                   <div className="flex items-center gap-3">
                     <span className="size-2 rounded-full bg-emerald-light shadow-[0_0_14px_rgba(26,122,90,.6)]" />
 
@@ -157,8 +157,12 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="absolute bottom-6 right-6 hidden items-center gap-3 xl:flex">
-          <span className="text-[0.55rem] uppercase tracking-[0.18em] text-white/20">
+        {/* Scroll marker is intentionally decorative */}
+        <div
+          className="absolute bottom-6 right-6 hidden items-center gap-3 xl:flex"
+          aria-hidden="true"
+        >
+          <span className="text-[0.55rem] uppercase tracking-[0.18em] text-white/45">
             Scroll to discover
           </span>
 
@@ -167,35 +171,37 @@ export default function Home() {
       </section>
 
       {/* Why Alfirdaus */}
-      <section className="relative overflow-hidden border-b border-white/[0.06] bg-ink-soft">
+      <section className="relative overflow-hidden border-b border-white/[0.08] bg-ink-soft">
         <div className="site-container section-space">
           <div className="grid gap-14 lg:grid-cols-[0.72fr_1.28fr] lg:gap-24">
+            {/* Introduction */}
             <div>
               <p className="eyebrow">Why Alfirdaus</p>
 
               <div className="mt-6 h-px w-12 bg-emerald-light" />
 
-              <p className="mt-6 max-w-xs text-sm font-light leading-7 text-white/40">
+              <p className="mt-6 max-w-xs text-sm font-light leading-7 text-white/65">
                 Our approach did not begin in a boardroom. It began with the
                 everyday realities of teaching, administration, and Islamic
                 education.
               </p>
             </div>
 
+            {/* Main positioning */}
             <div>
               <h2 className="text-balance max-w-4xl text-[clamp(2.4rem,4.5vw,4.6rem)] font-light leading-[1.06] tracking-[-0.045em] text-ivory">
                 We understand the problem because{" "}
-                <span className="text-white/30">we&apos;ve lived it.</span>
+                <span className="text-white/65">we&apos;ve lived it.</span>
               </h2>
 
-              <p className="mt-8 max-w-2xl text-[1rem] font-light leading-8 text-white/50">
+              <p className="mt-8 max-w-2xl text-[1rem] font-light leading-8 text-white/65">
                 Before Alfirdaus was a technology company, its founder was
                 teaching Qur&apos;an. Years spent in classrooms and school
                 administration revealed where conventional tools fall short —
                 and where thoughtful technology can make a real difference.
               </p>
 
-              <div className="mt-14 grid border-y border-white/[0.06] sm:grid-cols-3 sm:divide-x sm:divide-white/[0.06]">
+              <div className="mt-14 grid border-y border-white/[0.08] sm:grid-cols-3 sm:divide-x sm:divide-white/[0.08]">
                 {[
                   {
                     number: "01",
@@ -215,15 +221,15 @@ export default function Home() {
                 ].map((item) => (
                   <article
                     key={item.number}
-                    className="group border-b border-white/[0.06] py-7 last:border-b-0 sm:border-b-0 sm:px-7 sm:first:pl-0 sm:last:pr-0"
+                    className="group border-b border-white/[0.08] py-7 last:border-b-0 sm:border-b-0 sm:px-7 sm:first:pl-0 sm:last:pr-0"
                   >
                     <div className="flex items-center justify-between">
-                      <span className="font-mono text-[0.62rem] text-gold/60">
+                      <span className="font-mono text-[0.62rem] font-medium text-gold">
                         {item.number}
                       </span>
 
                       <span
-                        className="h-px w-5 bg-white/10 transition-all duration-300 group-hover:w-8 group-hover:bg-gold/70"
+                        className="h-px w-5 bg-white/20 transition-all duration-300 group-hover:w-8 group-hover:bg-gold/70"
                         aria-hidden="true"
                       />
                     </div>
@@ -232,7 +238,7 @@ export default function Home() {
                       {item.title}
                     </h3>
 
-                    <p className="mt-3 text-[0.78rem] font-light leading-6 text-white/35">
+                    <p className="mt-3 text-[0.78rem] font-light leading-6 text-white/65">
                       {item.text}
                     </p>
                   </article>
@@ -242,7 +248,7 @@ export default function Home() {
               <div className="mt-8">
                 <Link
                   href="/our-story"
-                  className="group inline-flex items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.12em] text-white/55 transition-colors hover:text-ivory"
+                  className="group inline-flex items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.12em] text-white/70 transition-colors hover:text-ivory"
                 >
                   Discover our story
 

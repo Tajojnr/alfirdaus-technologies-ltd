@@ -122,7 +122,7 @@ export default function Navbar() {
 
           <Link
             href="/contact"
-            className="rounded-full border border-gold bg-gold px-5 py-2.5 text-[0.7rem] font-semibold text-black shadow-[0_8px_30px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-gold-light hover:bg-gold-light hover:shadow-[0_8px_32px_rgba(201,160,61,0.16)]"
+            className="rounded-full border border-gold-light bg-gold-light px-5 py-2.5 text-[0.7rem] font-semibold text-black shadow-[0_8px_30px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-[#f3cf78] hover:bg-[#f3cf78] hover:shadow-[0_8px_32px_rgba(201,160,61,0.16)]"
           >
             Tell us your challenge
           </Link>
@@ -206,7 +206,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={closeMenu}
-              className="flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-5 text-[0.75rem] font-semibold text-black transition-colors hover:border-gold-light hover:bg-gold-light"
+              className="flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-5 text-[0.75rem] font-semibold text-black transition-colors hover:border-[#f3cf78] hover:bg-[#f3cf78]"
             >
               Tell us your challenge
             </Link>

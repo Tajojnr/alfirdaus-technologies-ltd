@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative min-h-screen overflow-hidden border-b border-white/[0.08]">
+      <section className="relative min-h-[100svh] overflow-hidden border-b border-white/[0.08]">
         {/* Cinematic background */}
         <div
           className="pointer-events-none absolute inset-0 overflow-hidden"
@@ -17,7 +17,7 @@ export default function Home() {
             loop
             playsInline
             preload="metadata"
-            poster="/video/alfirdaus-hero-poster.jpg"
+            poster="/video/alfirdaus-hero-poster.webp"
             className="hero-background-video absolute inset-0 h-full w-full object-cover"
           >
             <source
@@ -26,20 +26,16 @@ export default function Home() {
             />
           </video>
 
-          {/* Global dark treatment */}
           <div className="absolute inset-0 bg-[#080c0a]/70" />
 
-          {/* Stronger text-side contrast */}
           <div className="absolute inset-0 bg-gradient-to-r from-[#080c0a]/95 via-[#080c0a]/75 to-[#080c0a]/45" />
 
-          {/* Bottom transition */}
           <div className="absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-ink via-ink/70 to-transparent" />
 
-          {/* Brand ambience */}
           <div className="absolute left-[-12rem] top-[8rem] size-[30rem] rounded-full bg-emerald/15 blur-[140px]" />
+
           <div className="absolute right-[-8rem] top-[4rem] size-[24rem] rounded-full bg-gold/[0.07] blur-[130px]" />
 
-          {/* Subtle technical grid */}
           <div
             className="absolute inset-0 opacity-[0.025]"
             style={{
@@ -50,7 +46,7 @@ export default function Home() {
           />
         </div>
 
-        <div className="site-container relative flex min-h-screen items-center pb-16 pt-28">
+        <div className="site-container relative flex min-h-[100svh] items-center pb-16 pt-28">
           <div className="grid w-full items-center gap-16 lg:grid-cols-[0.92fr_1.08fr]">
             {/* Hero copy */}
             <div className="max-w-3xl">
@@ -111,7 +107,6 @@ export default function Home() {
 
               <div className="relative">
                 <div className="overflow-hidden border border-white/[0.12] bg-[#0b110d] shadow-[0_35px_100px_rgba(0,0,0,0.55)]">
-                  {/* Browser frame */}
                   <div className="flex h-11 items-center justify-between border-b border-white/[0.08] bg-[#0b110d]/95 px-4 backdrop-blur-xl">
                     <div className="flex items-center gap-1.5" aria-hidden="true">
                       <span className="size-1.5 rounded-full bg-white/20" />
@@ -131,14 +126,12 @@ export default function Home() {
                       src="/products/hifz-v2/hifz-v2-dashboard.png"
                       alt="Alfirdaus Hifz Version 2 interface for managing student Qur'an memorization and Murajaah progress"
                       fill
-                      priority
                       sizes="(max-width: 1024px) 0px, 55vw"
                       className="object-cover object-top"
                     />
                   </div>
                 </div>
 
-                {/* Hifz badge */}
                 <div className="absolute -bottom-6 -left-6 border border-gold/30 bg-[#0c140f]/95 px-5 py-4 shadow-xl shadow-black/40 backdrop-blur-xl">
                   <div className="flex items-center gap-3">
                     <span className="size-2 rounded-full bg-emerald-light shadow-[0_0_14px_rgba(26,122,90,.6)]" />
@@ -157,7 +150,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Scroll marker is intentionally decorative */}
         <div
           className="absolute bottom-6 right-6 hidden items-center gap-3 xl:flex"
           aria-hidden="true"
@@ -174,7 +166,6 @@ export default function Home() {
       <section className="relative overflow-hidden border-b border-white/[0.08] bg-ink-soft">
         <div className="site-container section-space">
           <div className="grid gap-14 lg:grid-cols-[0.72fr_1.28fr] lg:gap-24">
-            {/* Introduction */}
             <div>
               <p className="eyebrow">Why Alfirdaus</p>
 
@@ -187,7 +178,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Main positioning */}
             <div>
               <h2 className="text-balance max-w-4xl text-[clamp(2.4rem,4.5vw,4.6rem)] font-light leading-[1.06] tracking-[-0.045em] text-ivory">
                 We understand the problem because{" "}

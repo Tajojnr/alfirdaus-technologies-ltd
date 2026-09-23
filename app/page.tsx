@@ -69,7 +69,7 @@ export default function Home() {
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <Link
                   href="/solutions"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-6 text-[0.78rem] font-semibold text-black shadow-[0_10px_35px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-gold-light hover:bg-gold-light hover:shadow-[0_10px_40px_rgba(201,160,61,0.14)]"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-gold-light bg-gold-light px-6 text-[0.78rem] font-semibold text-black shadow-[0_10px_35px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-gold-light hover:bg-gold-light hover:shadow-[0_10px_40px_rgba(201,160,61,0.14)]"
                 >
                   Explore our solutions
                 </Link>

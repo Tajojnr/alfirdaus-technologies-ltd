@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
+
+import SiteChrome from "@/components/layout/SiteChrome";
 import OrganizationJsonLd from "@/components/seo/OrganizationJsonLd";
 import WebsiteJsonLd from "@/components/seo/WebsiteJsonLd";
 
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Alfirdaus Technologies builds practical technology for Islamic schools, from Qur'an memorization and school administration to teacher recruitment, student preparation, and digital solutions.",
+    "Alfirdaus Technologies builds practical technology for Islamic schools, educators, students, and scholars, including Hifz management, educational platforms, websites, and custom software.",
 
   applicationName: "Alfirdaus Technologies",
 
@@ -41,19 +41,6 @@ export const metadata: Metadata = {
   creator: "Alfirdaus Technologies Limited",
   publisher: "Alfirdaus Technologies Limited",
 
-  keywords: [
-    "Alfirdaus Technologies",
-    "Islamic school software",
-    "Islamic school management system",
-    "Hifz management system",
-    "Quran memorization tracking",
-    "Quran school software",
-    "Islamic education technology",
-    "Tahfiz management system",
-    "Islamic school Nigeria",
-    "EdTech Nigeria",
-  ],
-
   alternates: {
     canonical: "/",
   },
@@ -61,23 +48,33 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_NG",
-    url: "https://alfirdaus.com.ng",
+    url: "/",
     siteName: "Alfirdaus Technologies",
     title: "Alfirdaus Technologies | Technology for Islamic Education",
     description:
-      "Practical technology built around the real needs of Islamic schools and educators.",
+      "Practical technology built around the real needs of Islamic schools, educators, students, and scholars.",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Alfirdaus Technologies — Technology built for Islamic education",
+      },
+    ],
   },
 
   twitter: {
     card: "summary_large_image",
     title: "Alfirdaus Technologies | Technology for Islamic Education",
     description:
-      "Practical technology built around the real needs of Islamic schools and educators.",
+      "Practical technology built around the real needs of Islamic schools, educators, students, and scholars.",
+    images: ["/opengraph-image"],
   },
 
   robots: {
     index: true,
     follow: true,
+
     googleBot: {
       index: true,
       follow: true,
@@ -98,15 +95,11 @@ export default function RootLayout({
   return (
     <html lang="en" data-scroll-behavior="smooth">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-  <OrganizationJsonLd />
-  <WebsiteJsonLd />
+        <OrganizationJsonLd />
+        <WebsiteJsonLd />
 
-  <Navbar />
-
-  <main>{children}</main>
-
-  <Footer />
-</body>
+        <SiteChrome>{children}</SiteChrome>
+      </body>
     </html>
   );
 }

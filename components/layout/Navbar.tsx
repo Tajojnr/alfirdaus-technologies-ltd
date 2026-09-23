@@ -12,6 +12,9 @@ const navigation = [
   { label: "Our Story", href: "/our-story" },
 ];
 
+const primaryCta =
+  "rounded-full border border-gold/50 bg-gold/[0.08] font-semibold text-gold-light shadow-[0_8px_30px_rgba(201,160,61,0.04)] backdrop-blur-md transition-all duration-200 hover:border-gold/80 hover:bg-gold/[0.16] hover:text-[#f3cf78] hover:shadow-[0_8px_32px_rgba(201,160,61,0.10)]";
+
 export default function Navbar() {
   const pathname = usePathname();
 
@@ -115,24 +118,24 @@ export default function Navbar() {
         <div className="hidden shrink-0 items-center gap-3 lg:flex">
           <Link
             href="/contact"
-            className="rounded-full border border-white/[0.12] px-4 py-2.5 text-[0.7rem] font-medium text-white/75 transition-all duration-200 hover:border-white/25 hover:bg-white/[0.05] hover:text-ivory"
+            className="rounded-full border border-white/[0.12] px-4 py-2.5 text-[0.72rem] font-medium text-white/75 transition-all duration-200 hover:border-white/25 hover:bg-white/[0.05] hover:text-ivory"
           >
             Contact
           </Link>
 
           <Link
             href="/contact"
-            className="rounded-full border border-gold-light bg-gold-light px-5 py-2.5 text-[0.7rem] font-semibold text-black shadow-[0_8px_30px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-[#f3cf78] hover:bg-[#f3cf78] hover:shadow-[0_8px_32px_rgba(201,160,61,0.16)]"
+            className={`${primaryCta} px-5 py-2.5 text-[0.75rem]`}
           >
             Tell us your challenge
           </Link>
         </div>
 
-        {/* Mobile menu button */}
+        {/* Mobile trigger */}
         <button
           type="button"
           onClick={() => setMenuOpen((open) => !open)}
-          className="relative flex size-10 items-center justify-center rounded-full border border-white/[0.15] bg-white/[0.04] text-ivory transition-colors hover:bg-white/[0.08] lg:hidden"
+          className="relative flex size-10 items-center justify-center rounded-full border border-white/[0.15] bg-white/[0.04] text-ivory transition-colors duration-200 hover:bg-white/[0.08] lg:hidden"
           aria-label={
             menuOpen ? "Close navigation menu" : "Open navigation menu"
           }
@@ -198,7 +201,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={closeMenu}
-              className="flex min-h-12 items-center justify-center rounded-full border border-white/[0.15] px-5 text-[0.75rem] font-medium text-white/80 transition-colors hover:border-white/25 hover:text-ivory"
+              className="flex min-h-12 items-center justify-center rounded-full border border-white/[0.15] px-5 text-[0.75rem] font-medium text-white/80 transition-colors hover:border-white/25 hover:bg-white/[0.04] hover:text-ivory"
             >
               Contact
             </Link>
@@ -206,7 +209,7 @@ export default function Navbar() {
             <Link
               href="/contact"
               onClick={closeMenu}
-              className="flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-5 text-[0.75rem] font-semibold text-black transition-colors hover:border-[#f3cf78] hover:bg-[#f3cf78]"
+              className={`${primaryCta} flex min-h-12 items-center justify-center px-5 text-[0.75rem]`}
             >
               Tell us your challenge
             </Link>

@@ -104,24 +104,41 @@ export default function HifzPage() {
                 records.
               </p>
 
-              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <Link
-                  href="/contact?interest=hifz"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-6 text-[0.75rem] font-semibold text-ink transition-colors hover:border-gold-light hover:bg-gold-light"
-                >
-                  Discuss Hifz with us
-                </Link>
+              <div className="mt-9">
+  <div className="flex flex-col gap-3 sm:flex-row">
+    <Link
+      href="/demo/hifz"
+      className="group inline-flex min-h-12 items-center justify-center rounded-full border border-gold-light bg-gold-light px-6 text-[0.75rem] font-semibold text-black shadow-[0_10px_35px_rgba(201,160,61,0.1)] transition-all duration-200 hover:border-[#f3cf78] hover:bg-[#f3cf78] hover:shadow-[0_10px_40px_rgba(201,160,61,0.16)]"
+    >
+      Try interactive demo
 
-                <a
-                  href="#how-it-works"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.1] bg-white/[0.025] px-6 text-[0.75rem] font-medium text-white/65 transition-colors hover:bg-white/[0.05] hover:text-ivory"
-                >
-                  See how it works
-                  <span className="ml-3 text-gold" aria-hidden="true">
-                    ↓
-                  </span>
-                </a>
-              </div>
+      <span
+        className="ml-3 transition-transform duration-200 group-hover:translate-x-1"
+        aria-hidden="true"
+      >
+        →
+      </span>
+    </Link>
+
+    <Link
+      href="/contact?interest=hifz"
+      className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.14] bg-white/[0.025] px-6 text-[0.75rem] font-medium text-white/75 transition-colors hover:border-white/25 hover:bg-white/[0.05] hover:text-ivory"
+    >
+      Discuss Hifz with us
+    </Link>
+  </div>
+
+  <a
+    href="#how-it-works"
+    className="mt-5 inline-flex items-center gap-2 text-[0.66rem] font-medium uppercase tracking-[0.12em] text-white/60 transition-colors hover:text-ivory"
+  >
+    Or explore how it works
+
+    <span className="text-gold" aria-hidden="true">
+      ↓
+    </span>
+  </a>
+</div>
 
               <p className="mt-8 text-[0.62rem] font-medium uppercase tracking-[0.14em] text-white/25">
                 Designed from real Qur&apos;an classroom experience

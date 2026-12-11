@@ -8,6 +8,8 @@ import { useEffect, useState } from "react";
 const navigation = [
   { label: "Home", href: "/" },
   { label: "Solutions", href: "/solutions" },
+  { label: "Work", href: "/work" },
+  { label: "SMS", href: "/products/sms" },
   { label: "Hifz", href: "/products/hifz" },
   { label: "Our Story", href: "/our-story" },
 ];
@@ -92,7 +94,7 @@ export default function Navbar() {
         {/* Desktop navigation */}
         <nav
           aria-label="Main navigation"
-          className="absolute left-1/2 hidden -translate-x-1/2 items-center rounded-full border border-white/[0.1] bg-white/[0.04] p-1 shadow-[0_8px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl lg:flex"
+          className="absolute left-1/2 hidden -translate-x-1/2 items-center rounded-full border border-white/[0.1] bg-white/[0.04] p-1 shadow-[0_8px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl xl:flex"
         >
           {navigation.map((item) => {
             const active = isActive(item.href);
@@ -115,7 +117,7 @@ export default function Navbar() {
         </nav>
 
         {/* Desktop actions */}
-        <div className="hidden shrink-0 items-center gap-3 lg:flex">
+        <div className="hidden shrink-0 items-center gap-3 xl:flex">
           <Link
             href="/contact"
             className="rounded-full border border-white/[0.12] px-4 py-2.5 text-[0.72rem] font-medium text-white/75 transition-all duration-200 hover:border-white/25 hover:bg-white/[0.05] hover:text-ivory"
@@ -127,7 +129,7 @@ export default function Navbar() {
             href="/contact"
             className={`${primaryCta} px-5 py-2.5 text-[0.75rem]`}
           >
-            Tell us your challenge
+            Start a project
           </Link>
         </div>
 
@@ -135,7 +137,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setMenuOpen((open) => !open)}
-          className="relative flex size-10 items-center justify-center rounded-full border border-white/[0.15] bg-white/[0.04] text-ivory transition-colors duration-200 hover:bg-white/[0.08] lg:hidden"
+          className="relative flex size-10 items-center justify-center rounded-full border border-white/[0.15] bg-white/[0.04] text-ivory transition-colors duration-200 hover:bg-white/[0.08] xl:hidden"
           aria-label={
             menuOpen ? "Close navigation menu" : "Open navigation menu"
           }
@@ -161,7 +163,7 @@ export default function Navbar() {
       {/* Mobile navigation */}
       <div
         id="mobile-navigation"
-        className={`overflow-hidden border-t border-white/[0.08] bg-ink/95 backdrop-blur-2xl transition-[max-height,opacity] duration-300 lg:hidden ${
+        className={`overflow-hidden border-t border-white/[0.08] bg-ink/95 backdrop-blur-2xl transition-[max-height,opacity] duration-300 xl:hidden ${
           menuOpen
             ? "max-h-[34rem] opacity-100"
             : "pointer-events-none max-h-0 opacity-0"
@@ -211,7 +213,7 @@ export default function Navbar() {
               onClick={closeMenu}
               className={`${primaryCta} flex min-h-12 items-center justify-center px-5 text-[0.75rem]`}
             >
-              Tell us your challenge
+              Start a project
             </Link>
           </div>
         </nav>

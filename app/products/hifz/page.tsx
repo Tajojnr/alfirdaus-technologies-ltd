@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     canonical: "/products/hifz",
   },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Alfirdaus Technologies" }],
     title: "Alfirdaus Hifz | Qur'an Memorization Management System",
     description:
       "Know where every student stands. Manage Qur'an memorization and revision with a system designed around Islamic schools.",
@@ -67,17 +68,6 @@ export default function HifzPage() {
       {/* Hero */}
       <section className="relative min-h-screen overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <div className="absolute left-[-14rem] top-16 size-[35rem] rounded-full bg-emerald/15 blur-[150px]" />
-          <div className="absolute right-[-10rem] top-[-4rem] size-[32rem] rounded-full bg-gold/[0.07] blur-[150px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.03]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
         </div>
 
         <div className="site-container relative flex min-h-[calc(100vh-5rem)] items-center py-20 md:py-28">
@@ -140,17 +130,13 @@ export default function HifzPage() {
   </a>
 </div>
 
-              <p className="mt-8 text-[0.62rem] font-medium uppercase tracking-[0.14em] text-white/25">
+              <p className="mt-8 text-[0.62rem] font-medium uppercase tracking-[0.14em] text-white/55">
                 Designed from real Qur&apos;an classroom experience
               </p>
             </div>
 
             {/* Real product screenshot */}
             <div className="relative">
-              <div
-                className="absolute -inset-16 bg-emerald/[0.08] blur-[120px]"
-                aria-hidden="true"
-              />
 
               <div className="relative">
                 <ProductScreenshot
@@ -188,7 +174,7 @@ export default function HifzPage() {
             </div>
 
             <div>
-              <p className="max-w-2xl text-base font-light leading-8 text-white/45">
+              <p className="max-w-2xl text-base font-light leading-8 text-white/55">
                 Qur&apos;an memorization creates valuable information every
                 day. When that information lives only in notebooks, it becomes
                 difficult for teachers and school leaders to see the complete
@@ -209,7 +195,7 @@ export default function HifzPage() {
                       {challenge.title}
                     </h3>
 
-                    <p className="text-[0.78rem] font-light leading-6 text-white/35">
+                    <p className="text-[0.78rem] font-light leading-6 text-white/55">
                       {challenge.text}
                     </p>
                   </article>
@@ -229,10 +215,10 @@ export default function HifzPage() {
 
               <h2 className="mt-5 text-[clamp(2.2rem,4vw,3.8rem)] font-light leading-[1.08] tracking-[-0.04em] text-ivory">
                 Turn daily records into{" "}
-                <span className="text-white/30">useful visibility.</span>
+                <span className="text-white/55">useful visibility.</span>
               </h2>
 
-              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/40">
+              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/55">
                 Teachers record the work they already do. Alfirdaus Hifz
                 organizes those records so progress is easier to understand
                 across individual students and the wider Qur&apos;an
@@ -273,12 +259,12 @@ export default function HifzPage() {
             <div>
               <h2 className="max-w-3xl text-[clamp(2.2rem,4vw,4rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
                 Progress should have a history,{" "}
-                <span className="text-white/30">
+                <span className="text-white/55">
                   not just a current value.
                 </span>
               </h2>
 
-              <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/40">
+              <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/55">
                 Review previous Hifz and Murajaah records, understand
                 consistency over time, and keep the student&apos;s
                 memorization journey in one clearer record.
@@ -302,7 +288,7 @@ export default function HifzPage() {
                 Follow the journey
               </h3>
 
-              <p className="mt-3 max-w-md text-sm font-light leading-7 text-white/35">
+              <p className="mt-3 max-w-md text-sm font-light leading-7 text-white/55">
                 Hifz and Murajaah entries remain visible as a chronological
                 record instead of disappearing into separate notebooks.
               </p>
@@ -317,7 +303,7 @@ export default function HifzPage() {
                 Understand consistency
               </h3>
 
-              <p className="mt-3 max-w-md text-sm font-light leading-7 text-white/35">
+              <p className="mt-3 max-w-md text-sm font-light leading-7 text-white/55">
                 Historical records make patterns easier to see across
                 memorization, revision, Safhas completed, and weekly status.
               </p>
@@ -337,7 +323,7 @@ export default function HifzPage() {
                 Turn recorded progress into useful reports.
               </h2>
 
-              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/40">
+              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/55">
                 Use information already captured through the Hifz workflow to
                 prepare student progress reports without reconstructing the
                 memorization history manually.
@@ -369,7 +355,7 @@ export default function HifzPage() {
                 </span>
               </blockquote>
 
-              <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/40">
+              <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/55">
                 Better visibility can help teachers respond earlier, help
                 management understand programme performance, and preserve a
                 clearer record of each student&apos;s Qur&apos;an journey.
@@ -393,7 +379,7 @@ export default function HifzPage() {
               ”
             </blockquote>
 
-            <p className="mt-8 max-w-2xl text-sm font-light leading-7 text-white/40">
+            <p className="mt-8 max-w-2xl text-sm font-light leading-7 text-white/55">
               After years of teaching Qur&apos;an and later working in school
               administration, the need for a clearer way to manage
               memorization progress became impossible to ignore. The first
@@ -424,7 +410,7 @@ export default function HifzPage() {
                 See whether Alfirdaus Hifz fits the way your school works.
               </h2>
 
-              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/38">
+              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/55">
                 Tell us how your school currently records memorization and
                 revision, and where the process is becoming difficult to
                 manage.

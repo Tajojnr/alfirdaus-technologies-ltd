@@ -14,13 +14,25 @@ export default function SiteChrome({
   const isImmersiveDemo = pathname.startsWith("/demo/");
 
   if (isImmersiveDemo) {
-    return <main>{children}</main>;
+    return (
+      <main id="main" tabIndex={-1} className="outline-none">
+        {children}
+      </main>
+    );
   }
 
   return (
     <>
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-gold-light focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-black"
+      >
+        Skip to main content
+      </a>
       <Navbar />
-      <main>{children}</main>
+      <main id="main" tabIndex={-1} className="outline-none">
+        {children}
+      </main>
       <Footer />
     </>
   );

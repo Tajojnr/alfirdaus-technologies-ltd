@@ -27,7 +27,7 @@ export default function ProductScreenshot({
         </div>
 
         {label ? (
-          <span className="text-[0.55rem] font-medium uppercase tracking-[0.15em] text-white/25">
+          <span className="text-[0.55rem] font-medium uppercase tracking-[0.15em] text-white/55">
             {label}
           </span>
         ) : null}

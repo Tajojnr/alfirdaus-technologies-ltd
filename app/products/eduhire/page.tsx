@@ -4,11 +4,12 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "EduHire Nigeria | Teacher Recruitment for Islamic Schools",
   description:
-    "EduHire Nigeria is an Alfirdaus platform in development to help Islamic schools and educators connect more effectively for Qur'an, Arabic, Islamic Studies, Tahfiz, and education roles.",
+    "EduHire Nigeria is coming soon: an Alfirdaus platform to help Islamic schools and educators connect for Qur'an, Arabic, Islamic Studies and Tahfiz roles.",
   alternates: {
     canonical: "/products/eduhire",
   },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Alfirdaus Technologies" }],
     title: "EduHire Nigeria | Alfirdaus Technologies",
     description:
       "A recruitment platform being built around the hiring needs of Islamic schools and educators in Nigeria.",
@@ -36,17 +37,6 @@ export default function EduHirePage() {
       {/* Hero */}
       <section className="relative min-h-[85vh] overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <div className="absolute left-[-12rem] top-[-8rem] size-[36rem] rounded-full bg-emerald/15 blur-[150px]" />
-          <div className="absolute right-[-12rem] top-20 size-[32rem] rounded-full bg-gold/[0.06] blur-[150px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.025]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
         </div>
 
         <div className="site-container relative flex min-h-[calc(85vh-5rem)] items-center py-20 md:py-28">
@@ -56,7 +46,7 @@ export default function EduHirePage() {
                 <p className="eyebrow">EduHire Nigeria</p>
 
                 <span className="rounded-full border border-gold/20 bg-gold/[0.06] px-3 py-1 text-[0.56rem] font-medium uppercase tracking-[0.13em] text-gold">
-                  In development
+                  Coming soon
                 </span>
               </div>
 
@@ -65,9 +55,9 @@ export default function EduHirePage() {
                 <span className="gold-text">hard to find.</span>
               </h1>
 
-              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/48 md:text-[1.05rem]">
+              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/55 md:text-[1.05rem]">
                 EduHire Nigeria is being built to create a more focused way for
-                Islamic schools and educators to find each other — especially
+                Islamic schools and educators to find each other, especially
                 across Qur&apos;an, Arabic, Islamic Studies, Tahfiz, and related
                 education roles.
               </p>
@@ -77,24 +67,25 @@ export default function EduHirePage() {
                   href="/contact?interest=eduhire-school"
                   className="inline-flex min-h-12 items-center justify-center rounded-full border border-gold bg-gold px-6 text-[0.75rem] font-semibold text-ink transition-colors hover:border-gold-light hover:bg-gold-light"
                 >
-                  I represent a school
+                  Join the waitlist as a school
                 </Link>
 
                 <Link
                   href="/contact?interest=eduhire-teacher"
                   className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.1] bg-white/[0.02] px-6 text-[0.75rem] font-medium text-white/60 transition-colors hover:border-white/20 hover:text-ivory"
                 >
-                  I&apos;m an educator
+                  Join as an educator
                 </Link>
               </div>
+
+              <p className="mt-5 max-w-md text-sm font-light leading-7 text-white/60">
+                EduHire is not open yet. Leave your details and we will let you
+                know the moment it launches.
+              </p>
             </div>
 
             {/* Network visual */}
             <div className="relative hidden lg:block">
-              <div
-                className="absolute inset-0 bg-emerald/10 blur-[120px]"
-                aria-hidden="true"
-              />
 
               <div className="relative border border-white/[0.08] bg-[#0b110d]/90 p-8">
                 <div className="flex items-center justify-between border-b border-white/[0.06] pb-5">
@@ -118,7 +109,7 @@ export default function EduHirePage() {
                     <p className="mt-4 text-sm font-medium text-ivory">
                       Islamic school
                     </p>
-                    <p className="mt-1 text-[0.58rem] text-white/28">
+                    <p className="mt-1 text-[0.58rem] text-white/55">
                       Looking for the right educator
                     </p>
                   </div>
@@ -137,13 +128,13 @@ export default function EduHirePage() {
                     <p className="mt-4 text-sm font-medium text-ivory">
                       Educator
                     </p>
-                    <p className="mt-1 text-[0.58rem] text-white/28">
+                    <p className="mt-1 text-[0.58rem] text-white/55">
                       Ready for the right opportunity
                     </p>
                   </div>
                 </div>
 
-                <p className="border-t border-white/[0.06] pt-5 text-center text-[0.6rem] uppercase tracking-[0.14em] text-white/22">
+                <p className="border-t border-white/[0.06] pt-5 text-center text-[0.6rem] uppercase tracking-[0.14em] text-white/55">
                   A focused connection between schools and educators
                 </p>
               </div>
@@ -165,7 +156,7 @@ export default function EduHirePage() {
             </div>
 
             <div>
-              <p className="max-w-2xl text-base font-light leading-8 text-white/45">
+              <p className="max-w-2xl text-base font-light leading-8 text-white/55">
                 Islamic schools frequently depend on referrals, messaging
                 groups, and personal networks when looking for educators. Those
                 channels can be useful, but they make it difficult to search
@@ -204,7 +195,7 @@ export default function EduHirePage() {
 
             <h2 className="mt-5 max-w-3xl text-[clamp(2.3rem,4.5vw,4.3rem)] font-light leading-[1.07] tracking-[-0.045em] text-ivory">
               Built for the school searching and{" "}
-              <span className="text-white/30">the educator being discovered.</span>
+              <span className="text-white/55">the educator being discovered.</span>
             </h2>
           </div>
 
@@ -212,7 +203,7 @@ export default function EduHirePage() {
             <article className="border-b border-white/[0.07] p-7 lg:border-b-0 lg:border-r lg:p-10">
               <div className="flex items-center justify-between">
                 <p className="eyebrow">For schools</p>
-                <span className="font-mono text-xs text-white/15">01</span>
+                <span className="font-mono text-xs text-white/55">01</span>
               </div>
 
               <h3 className="mt-7 text-2xl font-light tracking-[-0.035em] text-ivory">
@@ -226,7 +217,7 @@ export default function EduHirePage() {
                     className="flex items-start gap-4 border-t border-white/[0.06] py-4"
                   >
                     <span className="mt-2 size-1.5 shrink-0 bg-emerald-light" />
-                    <p className="text-sm font-light leading-6 text-white/45">
+                    <p className="text-sm font-light leading-6 text-white/55">
                       {item}
                     </p>
                   </div>
@@ -237,7 +228,7 @@ export default function EduHirePage() {
             <article className="p-7 lg:p-10">
               <div className="flex items-center justify-between">
                 <p className="eyebrow">For educators</p>
-                <span className="font-mono text-xs text-white/15">02</span>
+                <span className="font-mono text-xs text-white/55">02</span>
               </div>
 
               <h3 className="mt-7 text-2xl font-light tracking-[-0.035em] text-ivory">
@@ -251,7 +242,7 @@ export default function EduHirePage() {
                     className="flex items-start gap-4 border-t border-white/[0.06] py-4"
                   >
                     <span className="mt-2 size-1.5 shrink-0 bg-gold" />
-                    <p className="text-sm font-light leading-6 text-white/45">
+                    <p className="text-sm font-light leading-6 text-white/55">
                       {item}
                     </p>
                   </div>
@@ -278,7 +269,7 @@ export default function EduHirePage() {
                 finished.
               </h2>
 
-              <p className="mt-7 max-w-2xl text-sm font-light leading-7 text-white/42">
+              <p className="mt-7 max-w-2xl text-sm font-light leading-7 text-white/55">
                 Schools and educators can express interest while development
                 continues. Feedback from both sides can help shape a platform
                 grounded in the realities of recruitment in Islamic education.
@@ -297,7 +288,7 @@ export default function EduHirePage() {
               <h2 className="mt-5 text-2xl font-light tracking-[-0.035em] text-ivory">
                 Looking for educators?
               </h2>
-              <p className="mt-4 max-w-md text-sm font-light leading-7 text-white/38">
+              <p className="mt-4 max-w-md text-sm font-light leading-7 text-white/55">
                 Tell us about the recruitment challenges your school currently
                 faces.
               </p>
@@ -316,7 +307,7 @@ export default function EduHirePage() {
               <h2 className="mt-5 text-2xl font-light tracking-[-0.035em] text-ivory">
                 Interested in opportunities?
               </h2>
-              <p className="mt-4 max-w-md text-sm font-light leading-7 text-white/38">
+              <p className="mt-4 max-w-md text-sm font-light leading-7 text-white/55">
                 Let us know what you teach and what you&apos;d want from a
                 dedicated educator recruitment platform.
               </p>

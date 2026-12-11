@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import FounderSection from "@/components/home/FounderSection";
+import GallerySection from "@/components/home/GallerySection";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -9,6 +11,7 @@ export const metadata: Metadata = {
     canonical: "/our-story",
   },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Alfirdaus Technologies" }],
     title: "Our Story | Alfirdaus Technologies",
     description:
       "Alfirdaus did not begin with software. It began in a Qur'an classroom.",
@@ -21,7 +24,7 @@ const timeline = [
     year: "2019",
     label: "The classroom",
     title: "It began with the Qur'an.",
-    text: "At sixteen, the journey began with teaching Qur'an after graduating from El-Kanemi College of Islamic Theology in Maiduguri. The first classroom was at a school managed by the founder's father, Ustaz Tajuddeen — later known as Al-Firdaus Islamic Academy.",
+    text: "At sixteen, the journey began with teaching Qur'an after graduating from El-Kanemi College of Islamic Theology in Maiduguri. The first classroom was at a school managed by the founder's father, Ustaz Tajuddeen, later known as Al-Firdaus Islamic Academy.",
   },
   {
     year: "2021",
@@ -61,17 +64,6 @@ export default function OurStoryPage() {
       {/* Hero */}
       <section className="relative overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <div className="absolute left-[-15rem] top-[-10rem] size-[38rem] rounded-full bg-emerald/15 blur-[160px]" />
-          <div className="absolute right-[-12rem] top-24 size-[30rem] rounded-full bg-gold/[0.06] blur-[150px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.025]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
         </div>
 
         <div className="site-container relative py-24 md:py-36">
@@ -84,7 +76,7 @@ export default function OurStoryPage() {
               <span className="gold-text">It began with the Qur&apos;an.</span>
             </h1>
 
-            <p className="mt-9 max-w-2xl text-base font-light leading-8 text-white/48 md:text-[1.05rem]">
+            <p className="mt-9 max-w-2xl text-base font-light leading-8 text-white/55 md:text-[1.05rem]">
               Before Alfirdaus Technologies became a company, there were years
               spent teaching, learning, administering schools, and experiencing
               the challenges of Islamic education from inside the institution.
@@ -93,8 +85,8 @@ export default function OurStoryPage() {
 
           <div className="mt-16 flex items-center gap-4 border-t border-white/[0.06] pt-6">
             <span className="h-px w-8 bg-emerald-light" aria-hidden="true" />
-            <span className="text-[0.62rem] font-medium uppercase tracking-[0.15em] text-white/28">
-              Maiduguri · Abuja · Keffi · 2019 — Today
+            <span className="text-[0.62rem] font-medium uppercase tracking-[0.15em] text-white/55">
+              Maiduguri · Abuja · Keffi · 2019, Today
             </span>
           </div>
         </div>
@@ -114,7 +106,7 @@ export default function OurStoryPage() {
                 to serve.
               </p>
 
-              <p className="mt-8 max-w-2xl text-sm font-light leading-7 text-white/42">
+              <p className="mt-8 max-w-2xl text-sm font-light leading-7 text-white/55">
                 The journey moved through Qur&apos;an classrooms, school
                 administration, Arabic and Islamic Studies teaching, computer
                 education, and eventually software development. Technology did
@@ -145,7 +137,7 @@ export default function OurStoryPage() {
                   {item.year}
                 </span>
 
-                <span className="text-[0.62rem] font-medium uppercase tracking-[0.14em] text-white/25">
+                <span className="text-[0.62rem] font-medium uppercase tracking-[0.14em] text-white/55">
                   {item.label}
                 </span>
 
@@ -153,7 +145,7 @@ export default function OurStoryPage() {
                   {item.title}
                 </h3>
 
-                <p className="max-w-xl text-[0.8rem] font-light leading-7 text-white/38">
+                <p className="max-w-xl text-[0.8rem] font-light leading-7 text-white/55">
                   {item.text}
                 </p>
               </article>
@@ -164,10 +156,6 @@ export default function OurStoryPage() {
 
       {/* Iteration */}
       <section className="relative overflow-hidden border-y border-white/[0.06] bg-ink-soft">
-        <div
-          className="pointer-events-none absolute right-[-10rem] top-[-10rem] size-[30rem] rounded-full bg-emerald/10 blur-[130px]"
-          aria-hidden="true"
-        />
 
         <div className="site-container relative py-24 md:py-32">
           <div className="grid gap-14 lg:grid-cols-[0.7fr_1.3fr]">
@@ -178,7 +166,7 @@ export default function OurStoryPage() {
                 20+
               </p>
 
-              <p className="mt-3 text-xs uppercase tracking-[0.14em] text-white/25">
+              <p className="mt-3 text-xs uppercase tracking-[0.14em] text-white/55">
                 versions explored
               </p>
             </div>
@@ -188,7 +176,7 @@ export default function OurStoryPage() {
                 The discarded versions were part of building the right one.
               </h2>
 
-              <p className="mt-7 max-w-2xl text-sm font-light leading-8 text-white/42">
+              <p className="mt-7 max-w-2xl text-sm font-light leading-8 text-white/55">
                 More than twenty versions of the software were built and
                 abandoned while the idea developed. Each iteration exposed a
                 new lesson about the technology, the workflow, or the problem
@@ -206,7 +194,7 @@ export default function OurStoryPage() {
           <div className="grid gap-14 lg:grid-cols-[0.7fr_1.3fr] lg:gap-24">
             <div>
               <p className="eyebrow">The name</p>
-              <p className="mt-6 text-sm font-light leading-7 text-white/35">
+              <p className="mt-6 text-sm font-light leading-7 text-white/55">
                 A connection back to where the journey started.
               </p>
             </div>
@@ -216,7 +204,7 @@ export default function OurStoryPage() {
                 Al-Firdaus became more than the name of a school.
               </h2>
 
-              <div className="mt-9 max-w-2xl space-y-6 text-sm font-light leading-8 text-white/42">
+              <div className="mt-9 max-w-2xl space-y-6 text-sm font-light leading-8 text-white/55">
                 <p>
                   As the project grew beyond a single application, the
                   founder sought the advice of his father, whose management of
@@ -249,10 +237,10 @@ export default function OurStoryPage() {
 
             <h2 className="mt-6 text-balance text-[clamp(2.5rem,5vw,5rem)] font-light leading-[1.05] tracking-[-0.05em] text-ivory">
               Technology built around Islamic education.{" "}
-              <span className="text-white/28">Not the other way around.</span>
+              <span className="text-white/55">Not the other way around.</span>
             </h2>
 
-            <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/42">
+            <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/55">
               Alfirdaus Technologies exists to empower Islamic schools with
               practical technology: preserving excellence in Qur&apos;an
               education, simplifying administration, strengthening access to
@@ -278,6 +266,10 @@ export default function OurStoryPage() {
           </div>
         </div>
       </section>
+
+      <GallerySection />
+
+      <FounderSection />
     </>
   );
 }

@@ -1,166 +1,67 @@
-import Image from "next/image";
+import type { Metadata } from "next";
 import Link from "next/link";
+import HeroMark from "@/components/home/HeroMark";
+import HeroShowcase from "@/components/home/HeroShowcase";
+import FounderSection from "@/components/home/FounderSection";
+import GallerySection from "@/components/home/GallerySection";
+import HomePaths from "@/components/home/HomePaths";
+import TrustStrip from "@/components/home/TrustStrip";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative min-h-[100svh] overflow-hidden border-b border-white/[0.08]">
-        {/* Cinematic background */}
-        <div
-          className="pointer-events-none absolute inset-0 overflow-hidden"
-          aria-hidden="true"
-        >
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            poster="/video/alfirdaus-hero-poster.webp"
-            className="hero-background-video absolute inset-0 h-full w-full object-cover"
-          >
-            <source
-              src="/video/alfirdaus-hero-final.mp4"
-              type="video/mp4"
-            />
-          </video>
+      <section className="overflow-hidden border-b border-white/[0.08] pb-16 pt-28 sm:pb-28 sm:pt-44">
+        <div className="site-container">
+          <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
+            <div className="order-2 lg:order-1">
+              <div className="rise-group">
+                <p className="eyebrow">Alfirdaus Technologies</p>
 
-          <div className="absolute inset-0 bg-[#080c0a]/70" />
+                <h1 className="text-balance mt-5 max-w-5xl text-[clamp(2.6rem,11.5vw,3.6rem)] font-light leading-[0.98] tracking-[-0.05em] text-ivory sm:mt-6 sm:text-[clamp(3.6rem,8vw,6rem)] lg:text-[clamp(3.4rem,5.6vw,5.6rem)]">
+                  Premium software,{" "}
+                  <span className="text-gold-light">built around you.</span>
+                </h1>
 
-          <div className="absolute inset-0 bg-gradient-to-r from-[#080c0a]/95 via-[#080c0a]/75 to-[#080c0a]/45" />
-
-          <div className="absolute inset-x-0 bottom-0 h-72 bg-gradient-to-t from-ink via-ink/70 to-transparent" />
-
-          <div className="absolute left-[-12rem] top-[8rem] size-[30rem] rounded-full bg-emerald/15 blur-[140px]" />
-
-          <div className="absolute right-[-8rem] top-[4rem] size-[24rem] rounded-full bg-gold/[0.07] blur-[130px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.025]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,0.35) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.35) 1px, transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
-        </div>
-
-        <div className="site-container relative flex min-h-[100svh] items-center pb-16 pt-28">
-          <div className="grid w-full items-center gap-16 lg:grid-cols-[0.92fr_1.08fr]">
-            {/* Hero copy */}
-            <div className="max-w-3xl">
-              <p className="eyebrow mb-6">
-                Built from inside Islamic education
-              </p>
-
-              <h1 className="text-balance max-w-3xl text-[clamp(3rem,6.2vw,5.8rem)] font-light leading-[0.98] tracking-[-0.055em] text-ivory">
-                Technology built for{" "}
-                <span className="gold-text">Islamic education.</span>
-              </h1>
-
-              <p className="text-pretty mt-7 max-w-2xl text-[1rem] font-light leading-8 text-white/75 md:text-[1.08rem]">
-                Alfirdaus builds practical technology around the real
-                challenges of Islamic schools — from Qur&apos;an memorization
-                and administration to teacher recruitment, student preparation,
-                and digital presence.
-              </p>
-
-              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-                <Link
-                  href="/solutions"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-gold-light bg-gold-light px-6 text-[0.78rem] font-semibold text-black shadow-[0_10px_35px_rgba(201,160,61,0.08)] transition-all duration-200 hover:border-gold-light hover:bg-gold-light hover:shadow-[0_10px_40px_rgba(201,160,61,0.14)]"
-                >
-                  Explore our solutions
-                </Link>
-
-                <Link
-                  href="/contact"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.16] bg-black/15 px-6 text-[0.78rem] font-medium text-ivory backdrop-blur-md transition-colors duration-200 hover:border-white/30 hover:bg-white/[0.07]"
-                >
-                  Tell us your challenge
-
-                  <span className="ml-3 text-gold" aria-hidden="true">
-                    →
-                  </span>
-                </Link>
-              </div>
-
-              <div className="mt-12 flex items-center gap-4 border-t border-white/[0.1] pt-6">
-                <span
-                  className="h-px w-8 bg-emerald-light"
-                  aria-hidden="true"
-                />
-
-                <p className="text-[0.67rem] font-medium uppercase tracking-[0.13em] text-white/60">
-                  Designed in Nigeria · Built from real educational experience
+                <p className="text-pretty mt-6 max-w-2xl text-base font-light leading-7 text-white/70 sm:mt-8 sm:text-lg sm:leading-8">
+                  School management systems, 3D websites and online stores for
+                  people who expect more. Built in Nigeria.
                 </p>
+
+                <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row">
+                  <Link
+                    href="/work"
+                    className="inline-flex min-h-12 items-center justify-center rounded-full border border-gold-light bg-gold-light px-7 text-[0.8rem] font-semibold text-black"
+                  >
+                    See our work
+                  </Link>
+                  <Link
+                    href="/products/sms"
+                    className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/[0.16] px-7 text-[0.8rem] font-medium text-ivory hover:border-white/30 hover:bg-white/[0.07]"
+                  >
+                    Explore Alfirdaus SMS
+                    <span className="ml-3 text-gold" aria-hidden="true">→</span>
+                  </Link>
+                </div>
               </div>
             </div>
 
-            {/* Real Hifz V2 */}
-            <div className="relative hidden lg:block">
-              <div
-                className="absolute -inset-16 bg-emerald/10 blur-[110px]"
-                aria-hidden="true"
-              />
-
-              <div className="relative">
-                <div className="overflow-hidden border border-white/[0.12] bg-[#0b110d] shadow-[0_35px_100px_rgba(0,0,0,0.55)]">
-                  <div className="flex h-11 items-center justify-between border-b border-white/[0.08] bg-[#0b110d]/95 px-4 backdrop-blur-xl">
-                    <div className="flex items-center gap-1.5" aria-hidden="true">
-                      <span className="size-1.5 rounded-full bg-white/20" />
-                      <span className="size-1.5 rounded-full bg-white/15" />
-                      <span className="size-1.5 rounded-full bg-white/10" />
-                    </div>
-
-                    <span className="text-[0.54rem] font-medium uppercase tracking-[0.16em] text-white/55">
-                      Alfirdaus Hifz · Version 2.0
-                    </span>
-
-                    <span className="w-8" aria-hidden="true" />
-                  </div>
-
-                  <div className="relative aspect-[16/10] overflow-hidden bg-white">
-                    <Image
-                      src="/products/hifz-v2/hifz-v2-dashboard.png"
-                      alt="Alfirdaus Hifz Version 2 interface for managing student Qur'an memorization and Murajaah progress"
-                      fill
-                      sizes="(max-width: 1024px) 0px, 55vw"
-                      className="object-cover object-top"
-                    />
-                  </div>
-                </div>
-
-                <div className="absolute -bottom-6 -left-6 border border-gold/30 bg-[#0c140f]/95 px-5 py-4 shadow-xl shadow-black/40 backdrop-blur-xl">
-                  <div className="flex items-center gap-3">
-                    <span className="size-2 rounded-full bg-emerald-light shadow-[0_0_14px_rgba(26,122,90,.6)]" />
-
-                    <p className="text-[0.54rem] font-medium uppercase tracking-[0.15em] text-gold">
-                      Hifz 2.0
-                    </p>
-                  </div>
-
-                  <p className="mt-2 max-w-[13rem] text-sm font-light leading-6 text-ivory">
-                    Built around the Qur&apos;an classroom.
-                  </p>
-                </div>
-              </div>
+            <div className="order-1 lg:order-2">
+              <HeroMark />
             </div>
           </div>
-        </div>
 
-        <div
-          className="absolute bottom-6 right-6 hidden items-center gap-3 xl:flex"
-          aria-hidden="true"
-        >
-          <span className="text-[0.55rem] uppercase tracking-[0.18em] text-white/45">
-            Scroll to discover
-          </span>
-
-          <span className="h-8 w-px bg-gradient-to-b from-gold/60 to-transparent" />
+          <HeroShowcase />
         </div>
       </section>
+
+      <TrustStrip />
+
+      <HomePaths />
 
       {/* Why Alfirdaus */}
       <section className="relative overflow-hidden border-b border-white/[0.08] bg-ink-soft">
@@ -187,7 +88,7 @@ export default function Home() {
               <p className="mt-8 max-w-2xl text-[1rem] font-light leading-8 text-white/65">
                 Before Alfirdaus was a technology company, its founder was
                 teaching Qur&apos;an. Years spent in classrooms and school
-                administration revealed where conventional tools fall short —
+                administration revealed where conventional tools fall short,
                 and where thoughtful technology can make a real difference.
               </p>
 
@@ -254,6 +155,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <FounderSection />
+
+      <GallerySection limit={4} />
     </>
   );
 }

@@ -10,13 +10,17 @@ const organization = {
 
   logo: {
     "@type": "ImageObject",
-    url: "https://alfirdaus.com.ng/brand/alfirdaus-logo.png",
+    url: "https://alfirdaus.com.ng/brand/alfirdaus-mark.png",
   },
 
   description:
-    "Alfirdaus Technologies Limited builds practical technology for Islamic schools, educators, students, and scholars.",
+    "Alfirdaus Technologies Limited builds school management systems, Hifz software, premium websites and AI-powered business tools.",
 
   foundingDate: "2026",
+
+  founder: {
+    "@id": "https://alfirdaus.com.ng/#founder",
+  },
 
   areaServed: {
     "@type": "Country",
@@ -32,7 +36,7 @@ const organization = {
   },
 
   sameAs: [
-    "https://web.facebook.com/profile.php?id=61569029526297",
+    "https://www.facebook.com/elkanemicollage",
     "https://www.youtube.com/@Alfirdaus-o5t",
     "https://www.tiktok.com/@al_firdaustechnologies",
   ],

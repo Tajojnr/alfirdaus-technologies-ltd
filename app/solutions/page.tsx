@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     canonical: "/solutions",
   },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Alfirdaus Technologies" }],
     title: "Technology Solutions for Islamic Schools | Alfirdaus Technologies",
     description:
       "Practical technology built around the real challenges of Islamic schools, educators, students, and scholars.",
@@ -19,16 +20,25 @@ export const metadata: Metadata = {
 const solutions = [
   {
     number: "01",
-    category: "Flagship system",
+    category: "Flagship product",
+    title: "Alfirdaus SMS",
+    statement: "One system for your whole school.",
+    description:
+      "A complete school management system built around your school: boarding and hostels, staff and student attendance, results, fees, Tahfeez and JAMB practice. One-time payment, no subscription, and the software is yours. Launching soon.",
+    href: "/products/sms",
+    featured: true,
+  },
+  {
+    number: "02",
+    category: "Tahfeez-only schools",
     title: "Hifz Management System",
     statement: "Know where every student stands.",
     description:
       "Replace scattered paper records with a clearer way to track Qur'an memorization, revision, class performance, and students who need attention.",
     href: "/products/hifz",
-    featured: true,
   },
   {
-    number: "02",
+    number: "03",
     category: "Digital presence",
     title: "Islamic School Websites",
     statement: "Your school, online.",
@@ -37,8 +47,8 @@ const solutions = [
     href: "/solutions/school-websites",
   },
   {
-    number: "03",
-    category: "Teacher recruitment",
+    number: "04",
+    category: "Teacher recruitment · Coming soon",
     title: "EduHire Nigeria",
     statement: "The right teacher shouldn't be hard to find.",
     description:
@@ -46,7 +56,7 @@ const solutions = [
     href: "/products/eduhire",
   },
   {
-    number: "04",
+    number: "05",
     category: "Student preparation",
     title: "Alfirdaus JAMB Forge",
     statement: "Prepare with purpose. Practice with direction.",
@@ -55,7 +65,7 @@ const solutions = [
     href: "/products/jamb-forge",
   },
   {
-    number: "05",
+    number: "06",
     category: "Bespoke systems",
     title: "Custom Software",
     statement: "Built around the way your school works.",
@@ -64,13 +74,22 @@ const solutions = [
     href: "/solutions/custom-software",
   },
   {
-    number: "06",
+    number: "07",
     category: "Knowledge & scholarship",
     title: "Scholar Websites",
     statement: "Give your knowledge a digital home.",
     description:
       "Professional digital platforms for professors, scholars, and educators to organize and preserve publications, lectures, research, and resources.",
     href: "/solutions/scholar-websites",
+  },
+  {
+    number: "08",
+    category: "For businesses",
+    title: "Flagship Websites and Stores",
+    statement: "Websites that feel like your brand.",
+    description:
+      "Cinematic 3D websites and online stores with AI assistants, for car dealers, real estate firms, watchmakers and gadget retailers.",
+    href: "/solutions/flagship-websites",
   },
 ];
 
@@ -81,21 +100,10 @@ export default function SolutionsPage() {
     <>
       <section className="relative overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <div className="absolute left-[-12rem] top-[-8rem] size-[34rem] rounded-full bg-emerald/15 blur-[150px]" />
-          <div className="absolute right-[-10rem] top-12 size-[28rem] rounded-full bg-gold/[0.06] blur-[140px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.025]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
         </div>
 
         <div className="site-container relative py-24 md:py-32">
-          <div className="max-w-4xl">
+          <div className="rise-group max-w-4xl">
             <p className="eyebrow">Our solutions</p>
 
             <h1 className="text-balance mt-7 text-[clamp(3rem,6vw,5.8rem)] font-light leading-[0.99] tracking-[-0.055em] text-ivory">
@@ -104,17 +112,17 @@ export default function SolutionsPage() {
             </h1>
 
             <p className="text-pretty mt-8 max-w-2xl text-base font-light leading-8 text-white/50 md:text-[1.05rem]">
-              Alfirdaus builds practical solutions around the challenges Islamic
-              schools and educators already recognize — from Qur&apos;an
-              memorization to recruitment, administration, preparation, and
-              digital presence.
+              Alfirdaus builds practical solutions around the challenges schools,
+              educators and businesses already recognize, from Qur&apos;an
+              memorization and school administration to recruitment,
+              preparation, and flagship digital experiences.
             </p>
           </div>
 
           <div className="mt-14 flex items-center gap-4 border-t border-white/[0.06] pt-6">
             <span className="h-px w-8 bg-emerald-light" aria-hidden="true" />
-            <p className="text-[0.66rem] font-medium uppercase tracking-[0.15em] text-white/30">
-              Six areas · One focus · Better Islamic education
+            <p className="text-[0.66rem] font-medium uppercase tracking-[0.15em] text-white/55">
+              Eight solutions · One standard · Built to last
             </p>
           </div>
         </div>
@@ -130,8 +138,8 @@ export default function SolutionsPage() {
               </h2>
             </div>
 
-            <span className="hidden font-mono text-xs text-white/20 md:block">
-              {flagship.number} / 06
+            <span className="hidden font-mono text-xs text-white/55 md:block">
+              {flagship.number} / {String(solutions.length).padStart(2, "0")}
             </span>
           </div>
 
@@ -139,10 +147,6 @@ export default function SolutionsPage() {
             href={flagship.href}
             className="group relative block overflow-hidden border border-emerald/35 bg-[#0b1510] transition-colors duration-300 hover:border-emerald-light/50"
           >
-            <div
-              className="pointer-events-none absolute right-[-8rem] top-[-10rem] size-[26rem] rounded-full bg-emerald/15 blur-[100px]"
-              aria-hidden="true"
-            />
 
             <div className="relative grid gap-12 p-7 md:p-10 lg:grid-cols-[0.9fr_1.1fr] lg:p-14">
               <div className="flex flex-col justify-between">
@@ -161,7 +165,7 @@ export default function SolutionsPage() {
                 </div>
 
                 <div className="mt-10 inline-flex items-center gap-3 text-[0.7rem] font-medium uppercase tracking-[0.13em] text-white/55">
-                  Explore Alfirdaus Hifz
+                  Explore {flagship.title}
                   <span
                     className="text-gold transition-transform duration-200 group-hover:translate-x-1"
                     aria-hidden="true"
@@ -172,7 +176,7 @@ export default function SolutionsPage() {
               </div>
 
               <div className="flex min-h-64 items-end border-l border-white/[0.06] lg:pl-12">
-                <p className="max-w-xl text-[1rem] font-light leading-8 text-white/45 md:text-lg md:leading-9">
+                <p className="max-w-xl text-[1rem] font-light leading-8 text-white/55 md:text-lg md:leading-9">
                   {flagship.description}
                 </p>
               </div>
@@ -184,11 +188,11 @@ export default function SolutionsPage() {
       <section className="bg-ink">
         <div className="site-container section-space">
           <div className="mb-12 max-w-2xl">
-            <p className="eyebrow">Across Islamic education</p>
+            <p className="eyebrow">Across schools and businesses</p>
             <h2 className="mt-5 text-[clamp(2.2rem,4vw,3.8rem)] font-light leading-[1.08] tracking-[-0.04em] text-ivory">
               Different challenges.
               <br />
-              <span className="text-white/30">Purpose-built answers.</span>
+              <span className="text-white/55">Purpose-built answers.</span>
             </h2>
           </div>
 
@@ -205,7 +209,7 @@ export default function SolutionsPage() {
                   <span className="font-mono text-[0.62rem] text-gold/50">
                     {solution.number}
                   </span>
-                  <span className="text-[0.58rem] font-medium uppercase tracking-[0.15em] text-white/25">
+                  <span className="text-[0.58rem] font-medium uppercase tracking-[0.15em] text-white/55">
                     {solution.category}
                   </span>
                 </div>
@@ -218,7 +222,7 @@ export default function SolutionsPage() {
                   {solution.statement}
                 </p>
 
-                <p className="mt-6 max-w-md text-[0.8rem] font-light leading-6 text-white/35">
+                <p className="mt-6 max-w-md text-[0.8rem] font-light leading-6 text-white/55">
                   {solution.description}
                 </p>
 
@@ -244,7 +248,7 @@ export default function SolutionsPage() {
               <h2 className="mt-4 max-w-2xl text-3xl font-light tracking-[-0.04em] text-ivory md:text-4xl">
                 Tell us what your institution is struggling with.
               </h2>
-              <p className="mt-4 max-w-xl text-sm font-light leading-7 text-white/40">
+              <p className="mt-4 max-w-xl text-sm font-light leading-7 text-white/55">
                 We&apos;ll help you determine whether an existing Alfirdaus
                 solution fits the problem or whether something more specific is
                 needed.

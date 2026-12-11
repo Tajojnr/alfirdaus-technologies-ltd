@@ -2,9 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 
 const solutions = [
+  { label: "Alfirdaus SMS", href: "/products/sms" },
   { label: "Hifz Management", href: "/products/hifz" },
+  { label: "Flagship Websites", href: "/solutions/flagship-websites" },
   { label: "Islamic School Websites", href: "/solutions/school-websites" },
-  { label: "EduHire Nigeria", href: "/products/eduhire" },
+  { label: "EduHire Nigeria (coming soon)", href: "/products/eduhire" },
   { label: "JAMB Forge", href: "/products/jamb-forge" },
   { label: "Custom Software", href: "/solutions/custom-software" },
   { label: "Scholar Websites", href: "/solutions/scholar-websites" },
@@ -13,6 +15,7 @@ const solutions = [
 const company = [
   { label: "Our Story", href: "/our-story" },
   { label: "Solutions", href: "/solutions" },
+  { label: "Our Work", href: "/work" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -71,7 +74,7 @@ function WhatsAppIcon() {
 const social = [
   {
     label: "Facebook",
-    href: "https://web.facebook.com/profile.php?id=61569029526297",
+    href: "https://www.facebook.com/elkanemicollage",
     icon: FacebookIcon,
   },
   {
@@ -128,7 +131,7 @@ export default function Footer() {
             </p>
 
             <p className="mt-7 text-[0.64rem] font-medium uppercase tracking-[0.14em] text-white/55">
-              Technology built for Islamic education.
+              Premium software and digital experiences, built in Nigeria.
             </p>
           </div>
 

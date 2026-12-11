@@ -24,6 +24,7 @@ export const metadata: Metadata = {
     canonical: "/solutions/scholar-websites",
   },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Alfirdaus Technologies" }],
     title: "Scholar & Professor Websites | Alfirdaus Technologies",
     description:
       "Give your knowledge a professional digital home for publications, books, research, lectures, articles, and educational work.",
@@ -103,17 +104,6 @@ export default function ScholarWebsitesPage() {
       {/* Hero */}
       <section className="relative min-h-[88vh] overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <div className="absolute left-[-14rem] top-[-10rem] size-[38rem] rounded-full bg-emerald/15 blur-[155px]" />
-          <div className="absolute right-[-10rem] top-12 size-[30rem] rounded-full bg-gold/[0.07] blur-[145px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.025]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
         </div>
 
         <div className="site-container relative flex min-h-[calc(88vh-5rem)] items-center py-20 md:py-28">
@@ -126,7 +116,7 @@ export default function ScholarWebsitesPage() {
                 <span className="gold-text">a digital home.</span>
               </h1>
 
-              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/48 md:text-[1.05rem]">
+              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/55 md:text-[1.05rem]">
                 Professional websites for scholars, professors, researchers,
                 authors, and educators who need one reliable place for their
                 biography, publications, books, research, lectures, and work.
@@ -154,10 +144,6 @@ export default function ScholarWebsitesPage() {
 
             {/* Knowledge archive visual */}
             <div className="relative hidden lg:block">
-              <div
-                className="absolute inset-0 bg-emerald/10 blur-[120px]"
-                aria-hidden="true"
-              />
 
               <div className="relative border border-white/[0.08] bg-[#0a100c]/95 p-8">
                 <div className="border-b border-white/[0.06] pb-6">
@@ -185,7 +171,7 @@ export default function ScholarWebsitesPage() {
                     >
                       <div>
                         <p className="text-sm text-white/60">{title}</p>
-                        <p className="mt-1 text-[0.55rem] text-white/22">
+                        <p className="mt-1 text-[0.55rem] text-white/55">
                           {text}
                         </p>
                       </div>
@@ -197,7 +183,7 @@ export default function ScholarWebsitesPage() {
                   ))}
                 </div>
 
-                <p className="border-t border-white/[0.06] pt-5 text-[0.58rem] leading-5 text-white/22">
+                <p className="border-t border-white/[0.06] pt-5 text-[0.58rem] leading-5 text-white/55">
                   A structure designed around knowledge rather than a generic
                   personal profile.
                 </p>
@@ -218,19 +204,19 @@ export default function ScholarWebsitesPage() {
             <div>
               <h2 className="max-w-4xl text-[clamp(2.3rem,4.5vw,4.4rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
                 Years of knowledge can end up{" "}
-                <span className="text-white/30">
+                <span className="text-white/55">
                   scattered across the internet.
                 </span>
               </h2>
 
-              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/42">
+              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/55">
                 A book may be listed on one platform, lectures uploaded
                 somewhere else, research hosted by an institution, and
                 biographical information repeated inconsistently across
                 different websites.
               </p>
 
-              <p className="mt-5 max-w-2xl text-sm font-light leading-7 text-white/32">
+              <p className="mt-5 max-w-2xl text-sm font-light leading-7 text-white/55">
                 A personal scholarly website does not need to replace those
                 platforms. It can become the authoritative home that connects
                 them.
@@ -251,7 +237,7 @@ export default function ScholarWebsitesPage() {
 
             <h2 className="mt-5 text-[clamp(2.3rem,4.5vw,4.2rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
               Organize the work around{" "}
-              <span className="text-white/30">the knowledge itself.</span>
+              <span className="text-white/55">the knowledge itself.</span>
             </h2>
           </div>
 
@@ -271,7 +257,7 @@ export default function ScholarWebsitesPage() {
                   {item.title}
                 </h3>
 
-                <p className="mt-4 max-w-xs text-[0.78rem] font-light leading-6 text-white/35">
+                <p className="mt-4 max-w-xs text-[0.78rem] font-light leading-6 text-white/55">
                   {item.text}
                 </p>
               </article>
@@ -298,12 +284,12 @@ export default function ScholarWebsitesPage() {
             <div>
               <h2 className="max-w-3xl text-[clamp(2.3rem,4.5vw,4.2rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
                 See what a scholar&apos;s{" "}
-                <span className="text-white/30">
+                <span className="text-white/55">
                   digital home can become.
                 </span>
               </h2>
 
-              <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/40">
+              <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/55">
                 We created a fictional Arabic professor portfolio to
                 demonstrate how biography, books, academic work, and knowledge
                 can be brought together in one professional online experience.
@@ -319,10 +305,6 @@ export default function ScholarWebsitesPage() {
             aria-label="Open the fictional Arabic professor portfolio demonstration in a new tab"
           >
             <div className="relative">
-              <div
-                className="absolute -inset-8 bg-emerald/[0.07] blur-[100px]"
-                aria-hidden="true"
-              />
 
               <ProductScreenshot
                 src="/portfolio/scholar/scholar-portfolio-demo.png"
@@ -336,7 +318,7 @@ export default function ScholarWebsitesPage() {
                     Arabic Professor Portfolio
                   </p>
 
-                  <p className="mt-1 text-[0.65rem] text-white/30">
+                  <p className="mt-1 text-[0.65rem] text-white/55">
                     Demonstration project · Fictional person and content
                   </p>
                 </div>
@@ -354,7 +336,7 @@ export default function ScholarWebsitesPage() {
             </div>
           </a>
 
-          <p className="mt-5 max-w-3xl text-[0.6rem] leading-5 text-white/22">
+          <p className="mt-5 max-w-3xl text-[0.6rem] leading-5 text-white/55">
             This demonstration uses a fictional professor, fictional
             publications, and fictional biographical information. It is
             presented solely as an example of Alfirdaus Technologies&apos;
@@ -410,7 +392,7 @@ export default function ScholarWebsitesPage() {
               </span>
             </blockquote>
 
-            <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/40">
+            <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/55">
               The value is not simply having a professional profile. A
               thoughtfully structured digital home can make years of scholarly
               work more accessible to students, researchers, readers, and
@@ -427,7 +409,7 @@ export default function ScholarWebsitesPage() {
             <div>
               <p className="eyebrow">Our approach</p>
 
-              <p className="mt-6 max-w-sm text-sm font-light leading-7 text-white/35">
+              <p className="mt-6 max-w-sm text-sm font-light leading-7 text-white/55">
                 The website should reflect the body of work rather than force
                 every scholar into the same template.
               </p>
@@ -447,7 +429,7 @@ export default function ScholarWebsitesPage() {
                     {item.title}
                   </h3>
 
-                  <p className="text-[0.78rem] font-light leading-6 text-white/35">
+                  <p className="text-[0.78rem] font-light leading-6 text-white/55">
                     {item.text}
                   </p>
                 </article>
@@ -468,7 +450,7 @@ export default function ScholarWebsitesPage() {
                 Bring your work together in one professional place.
               </h2>
 
-              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/38">
+              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/55">
                 Tell us about the knowledge, publications, and educational work
                 you want your website to organize.
               </p>

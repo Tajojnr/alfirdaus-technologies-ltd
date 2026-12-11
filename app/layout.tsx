@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -18,16 +18,21 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  themeColor: "#080c0a",
+  colorScheme: "dark",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://alfirdaus.com.ng"),
 
   title: {
-    default: "Alfirdaus Technologies | Technology for Islamic Education",
+    default: "Alfirdaus Technologies | School Systems & Premium Websites",
     template: "%s | Alfirdaus Technologies",
   },
 
   description:
-    "Alfirdaus Technologies builds practical technology for Islamic schools, educators, students, and scholars, including Hifz management, educational platforms, websites, and custom software.",
+    "Premium software built in Nigeria: school management systems for Islamic schools, Hifz tools, 3D websites and AI-powered stores.",
 
   applicationName: "Alfirdaus Technologies",
 
@@ -41,33 +46,29 @@ export const metadata: Metadata = {
   creator: "Alfirdaus Technologies Limited",
   publisher: "Alfirdaus Technologies Limited",
 
-  alternates: {
-    canonical: "/",
-  },
-
   openGraph: {
     type: "website",
     locale: "en_NG",
     url: "/",
     siteName: "Alfirdaus Technologies",
-    title: "Alfirdaus Technologies | Technology for Islamic Education",
+    title: "Alfirdaus Technologies | School Systems & Premium Websites",
     description:
-      "Practical technology built around the real needs of Islamic schools, educators, students, and scholars.",
+      "School management systems, Hifz software, 3D websites and AI-powered stores, built in Nigeria.",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Alfirdaus Technologies — Technology built for Islamic education",
+        alt: "Alfirdaus Technologies: premium software and digital experiences",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Alfirdaus Technologies | Technology for Islamic Education",
+    title: "Alfirdaus Technologies | School Systems & Premium Websites",
     description:
-      "Practical technology built around the real needs of Islamic schools, educators, students, and scholars.",
+      "School management systems, Hifz software, 3D websites and AI-powered stores, built in Nigeria.",
     images: ["/opengraph-image"],
   },
 

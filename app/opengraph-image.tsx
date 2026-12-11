@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Alfirdaus Technologies — Technology built for Islamic education";
+  "Alfirdaus Technologies: premium software and digital experiences";
 
 export const size = {
   width: 1200,
@@ -25,49 +25,6 @@ export default function OpenGraphImage() {
           fontFamily: "Arial, sans-serif",
         }}
       >
-        {/* Grid */}
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            display: "flex",
-            opacity: 0.05,
-            backgroundImage:
-              "linear-gradient(rgba(255,255,255,.3) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.3) 1px, transparent 1px)",
-            backgroundSize: "64px 64px",
-          }}
-        />
-
-        {/* Emerald glow */}
-        <div
-          style={{
-            position: "absolute",
-            width: 600,
-            height: 600,
-            left: -250,
-            top: -230,
-            display: "flex",
-            borderRadius: "50%",
-            background: "rgba(15,90,66,.3)",
-            filter: "blur(100px)",
-          }}
-        />
-
-        {/* Gold glow */}
-        <div
-          style={{
-            position: "absolute",
-            width: 420,
-            height: 420,
-            right: -180,
-            bottom: -200,
-            display: "flex",
-            borderRadius: "50%",
-            background: "rgba(201,160,61,.15)",
-            filter: "blur(90px)",
-          }}
-        />
-
         {/* Content */}
         <div
           style={{
@@ -144,7 +101,7 @@ export default function OpenGraphImage() {
                 letterSpacing: "4px",
               }}
             >
-              Built from inside Islamic education
+              Software and digital experiences
             </span>
 
             <span
@@ -155,7 +112,7 @@ export default function OpenGraphImage() {
                 letterSpacing: "-3px",
               }}
             >
-              Technology built for
+              Premium software,
             </span>
 
             <span
@@ -167,7 +124,7 @@ export default function OpenGraphImage() {
                 letterSpacing: "-3px",
               }}
             >
-              Islamic education.
+              built around you.
             </span>
           </div>
 

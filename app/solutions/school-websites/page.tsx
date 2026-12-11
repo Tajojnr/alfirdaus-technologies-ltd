@@ -28,6 +28,7 @@ export const metadata: Metadata = {
     canonical: "/solutions/school-websites",
   },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Alfirdaus Technologies" }],
     title: "Islamic School Websites | Alfirdaus Technologies",
     description:
       "Professional school websites built around the information parents, students, and communities actually need.",
@@ -75,17 +76,6 @@ export default function SchoolWebsitesPage() {
       {/* Hero */}
       <section className="relative min-h-[88vh] overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <div className="absolute left-[-14rem] top-[-8rem] size-[38rem] rounded-full bg-emerald/15 blur-[155px]" />
-          <div className="absolute right-[-10rem] top-16 size-[30rem] rounded-full bg-gold/[0.07] blur-[145px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.025]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
         </div>
 
         <div className="site-container relative flex min-h-[calc(88vh-5rem)] items-center py-20 md:py-28">
@@ -98,9 +88,9 @@ export default function SchoolWebsitesPage() {
               <span className="gold-text">properly represented online.</span>
             </h1>
 
-            <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/48 md:text-[1.05rem]">
+            <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/55 md:text-[1.05rem]">
               We design professional websites around the way Islamic schools
-              communicate — giving Qur&apos;an education, academics,
+              communicate, giving Qur&apos;an education, academics,
               admissions, values, and community a clear digital home.
             </p>
 
@@ -140,7 +130,7 @@ export default function SchoolWebsitesPage() {
             </div>
 
             <div>
-              <p className="max-w-2xl text-base font-light leading-8 text-white/45">
+              <p className="max-w-2xl text-base font-light leading-8 text-white/55">
                 A school website should answer important questions before a
                 parent needs to make a phone call. What does the school stand
                 for? How strong is its Qur&apos;an programme? What does it
@@ -165,7 +155,7 @@ export default function SchoolWebsitesPage() {
 
             <h2 className="mt-5 text-[clamp(2.3rem,4.5vw,4.3rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
               The information that matters,{" "}
-              <span className="text-white/30">given room to matter.</span>
+              <span className="text-white/55">given room to matter.</span>
             </h2>
           </div>
 
@@ -187,7 +177,7 @@ export default function SchoolWebsitesPage() {
                   {item.title}
                 </h3>
 
-                <p className="mt-4 max-w-xs text-[0.78rem] font-light leading-6 text-white/35">
+                <p className="mt-4 max-w-xs text-[0.78rem] font-light leading-6 text-white/55">
                   {item.text}
                 </p>
               </article>
@@ -256,7 +246,7 @@ export default function SchoolWebsitesPage() {
           EL-KA
         </h3>
 
-        <p className="mt-3 max-w-xl text-sm font-light leading-7 text-white/38">
+        <p className="mt-3 max-w-xl text-sm font-light leading-7 text-white/55">
           A live website project by Alfirdaus Technologies. Explore the
           finished experience directly on the school&apos;s domain.
         </p>
@@ -276,7 +266,7 @@ export default function SchoolWebsitesPage() {
   </div>
 </a>
 
-          <p className="mt-5 text-[0.6rem] leading-5 text-white/22">
+          <p className="mt-5 text-[0.6rem] leading-5 text-white/55">
             External link. The live site opens in a new browser tab.
           </p>
         </div>
@@ -327,7 +317,7 @@ export default function SchoolWebsitesPage() {
 
                   <h3 className="text-sm font-medium text-ivory">{title}</h3>
 
-                  <p className="text-[0.78rem] font-light leading-6 text-white/35">
+                  <p className="text-[0.78rem] font-light leading-6 text-white/55">
                     {text}
                   </p>
                 </div>

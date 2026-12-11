@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     canonical: "/products/jamb-forge",
   },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Alfirdaus Technologies" }],
     title: "Alfirdaus JAMB Forge | Prepare With Purpose",
     description:
       "Structured JAMB preparation designed to help students practise with direction and understand their progress.",
@@ -77,17 +78,6 @@ export default function JambForgePage() {
       {/* Hero */}
       <section className="relative min-h-screen overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <div className="absolute left-[-12rem] top-[-10rem] size-[36rem] rounded-full bg-emerald/15 blur-[150px]" />
-          <div className="absolute right-[-10rem] top-8 size-[32rem] rounded-full bg-gold/[0.08] blur-[150px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.025]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
         </div>
 
         <div className="site-container relative flex min-h-[calc(100vh-5rem)] items-center py-20 md:py-28">
@@ -138,10 +128,6 @@ export default function JambForgePage() {
 
             {/* Real Version 1 interface */}
             <div className="relative">
-              <div
-                className="absolute -inset-16 bg-gold/[0.06] blur-[120px]"
-                aria-hidden="true"
-              />
 
               <div className="relative">
                 <ProductScreenshot
@@ -181,7 +167,7 @@ export default function JambForgePage() {
             </div>
 
             <div>
-              <p className="max-w-2xl text-base font-light leading-8 text-white/45">
+              <p className="max-w-2xl text-base font-light leading-8 text-white/55">
                 Students can have textbooks, past questions, and digital
                 resources and still struggle to prepare consistently. The
                 missing piece is often structure: knowing how to practise,
@@ -203,7 +189,7 @@ export default function JambForgePage() {
                       {principle.title}
                     </h3>
 
-                    <p className="text-[0.78rem] font-light leading-6 text-white/35">
+                    <p className="text-[0.78rem] font-light leading-6 text-white/55">
                       {principle.text}
                     </p>
                   </article>
@@ -225,12 +211,12 @@ export default function JambForgePage() {
             <div>
               <h2 className="max-w-3xl text-[clamp(2.3rem,4.5vw,4.3rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
                 Practice should be part of a system,{" "}
-                <span className="text-white/30">
+                <span className="text-white/55">
                   not a collection of random attempts.
                 </span>
               </h2>
 
-              <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/40">
+              <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/55">
                 JAMB Forge Version 1 already provided structured question
                 workflows designed to give students a clearer preparation
                 environment.
@@ -257,7 +243,7 @@ export default function JambForgePage() {
                 Move from practice sessions to a fuller examination experience.
               </h2>
 
-              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/40">
+              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/55">
                 Full mock sessions give students another preparation mode:
                 moving through a broader set of questions in a more complete
                 testing experience.
@@ -281,10 +267,10 @@ export default function JambForgePage() {
 
             <h2 className="mt-5 text-[clamp(2.3rem,4.5vw,4.2rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
               Preparation can also create{" "}
-              <span className="text-white/30">healthy motivation.</span>
+              <span className="text-white/55">healthy motivation.</span>
             </h2>
 
-            <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/40">
+            <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/55">
               Version 1 included leaderboard functionality that allowed
               performance to become visible within the learning experience.
             </p>
@@ -314,13 +300,13 @@ export default function JambForgePage() {
                 The next version of Forge is almost here.
               </h2>
 
-              <p className="mt-7 max-w-lg text-sm font-light leading-7 text-white/40">
+              <p className="mt-7 max-w-lg text-sm font-light leading-7 text-white/55">
                 The interfaces above show real functionality from Version 1.
                 Version 2.0 is being upgraded around a more deliberate,
                 refined preparation experience.
               </p>
 
-              <p className="mt-4 max-w-lg text-sm font-light leading-7 text-white/30">
+              <p className="mt-4 max-w-lg text-sm font-light leading-7 text-white/55">
                 We&apos;ll publish the complete Version 2.0 feature set and new
                 interface when the release is ready.
               </p>
@@ -359,7 +345,7 @@ export default function JambForgePage() {
               <span className="text-gold">right or wrong.</span>
             </blockquote>
 
-            <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/40">
+            <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/55">
               Good preparation also means understanding patterns, identifying
               weak areas, building consistency, and approaching practice with
               greater direction.
@@ -379,7 +365,7 @@ export default function JambForgePage() {
                 Be among the first to know when the new Forge goes live.
               </h2>
 
-              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/38">
+              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/55">
                 Register your interest and we&apos;ll have a clear place to
                 direct students and institutions when Version 2.0 is ready.
               </p>
@@ -396,7 +382,7 @@ export default function JambForgePage() {
             </Link>
           </div>
 
-          <p className="mt-12 border-t border-white/[0.06] pt-5 text-[0.58rem] leading-5 text-white/22">
+          <p className="mt-12 border-t border-white/[0.06] pt-5 text-[0.58rem] leading-5 text-white/55">
             JAMB Forge is an independent educational preparation product by
             Alfirdaus Technologies Limited. It is not affiliated with or
             endorsed by the Joint Admissions and Matriculation Board (JAMB).

@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     canonical: "/solutions/custom-software",
   },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Alfirdaus Technologies" }],
     title: "Custom Software for Islamic Schools | Alfirdaus Technologies",
     description:
       "When existing software does not fit the way your institution works, we build around the problem.",
@@ -107,17 +108,6 @@ export default function CustomSoftwarePage() {
       {/* Hero */}
       <section className="relative min-h-[88vh] overflow-hidden border-b border-white/[0.06] pt-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-          <div className="absolute left-[-14rem] top-[-8rem] size-[38rem] rounded-full bg-emerald/15 blur-[155px]" />
-          <div className="absolute right-[-12rem] top-10 size-[32rem] rounded-full bg-gold/[0.06] blur-[150px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.025]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px)",
-              backgroundSize: "64px 64px",
-            }}
-          />
         </div>
 
         <div className="site-container relative flex min-h-[calc(88vh-5rem)] items-center py-20 md:py-28">
@@ -130,7 +120,7 @@ export default function CustomSoftwarePage() {
                 <span className="gold-text">your institution works.</span>
               </h1>
 
-              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/48 md:text-[1.05rem]">
+              <p className="mt-8 max-w-2xl text-base font-light leading-8 text-white/55 md:text-[1.05rem]">
                 When existing software cannot properly handle an important
                 process, Alfirdaus can design a system around the workflow,
                 people, and information your institution actually depends on.
@@ -158,10 +148,6 @@ export default function CustomSoftwarePage() {
 
             {/* Workflow visual */}
             <div className="relative hidden lg:block">
-              <div
-                className="absolute inset-0 bg-emerald/10 blur-[120px]"
-                aria-hidden="true"
-              />
 
               <div className="relative border border-white/[0.08] bg-[#0a100c]/95 p-8">
                 <div className="flex items-center justify-between border-b border-white/[0.06] pb-5">
@@ -174,7 +160,7 @@ export default function CustomSoftwarePage() {
                     </p>
                   </div>
 
-                  <span className="font-mono text-[0.55rem] text-white/20">
+                  <span className="font-mono text-[0.55rem] text-white/55">
                     ALF / CUSTOM
                   </span>
                 </div>
@@ -209,8 +195,8 @@ export default function CustomSoftwarePage() {
                   ))}
                 </div>
 
-                <p className="border-t border-white/[0.06] pt-5 text-[0.6rem] leading-5 text-white/25">
-                  Technology is selected after the problem is understood — not
+                <p className="border-t border-white/[0.06] pt-5 text-[0.6rem] leading-5 text-white/55">
+                  Technology is selected after the problem is understood, not
                   before.
                 </p>
               </div>
@@ -230,19 +216,19 @@ export default function CustomSoftwarePage() {
             <div>
               <h2 className="max-w-4xl text-[clamp(2.3rem,4.5vw,4.4rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
                 Not every institutional problem{" "}
-                <span className="text-white/30">
+                <span className="text-white/55">
                   fits inside someone else&apos;s template.
                 </span>
               </h2>
 
-              <p className="mt-7 max-w-2xl text-base font-light leading-8 text-white/42">
+              <p className="mt-7 max-w-2xl text-base font-light leading-8 text-white/55">
                 Schools develop their own processes over years of operation.
                 Sometimes a standard platform handles them well. Sometimes it
                 forces staff into workarounds, duplicated records, or manual
                 processes that the software was supposed to eliminate.
               </p>
 
-              <p className="mt-5 max-w-2xl text-sm font-light leading-7 text-white/32">
+              <p className="mt-5 max-w-2xl text-sm font-light leading-7 text-white/55">
                 Custom development is appropriate when the problem is
                 important enough and specific enough that adapting the
                 institution to unsuitable software would create more friction
@@ -261,10 +247,10 @@ export default function CustomSoftwarePage() {
 
             <h2 className="mt-5 text-[clamp(2.3rem,4.5vw,4.2rem)] font-light leading-[1.08] tracking-[-0.045em] text-ivory">
               Start with what your team{" "}
-              <span className="text-white/30">struggles to manage.</span>
+              <span className="text-white/55">struggles to manage.</span>
             </h2>
 
-            <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/38">
+            <p className="mt-6 max-w-xl text-sm font-light leading-7 text-white/55">
               These are examples, not fixed packages. The point of custom
               software is that the scope follows the problem.
             </p>
@@ -286,7 +272,7 @@ export default function CustomSoftwarePage() {
                   {item.title}
                 </h3>
 
-                <p className="mt-4 max-w-xs text-[0.78rem] font-light leading-6 text-white/35">
+                <p className="mt-4 max-w-xs text-[0.78rem] font-light leading-6 text-white/55">
                   {item.text}
                 </p>
               </article>
@@ -311,7 +297,7 @@ export default function CustomSoftwarePage() {
                 Build second.
               </h2>
 
-              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/38">
+              <p className="mt-6 max-w-md text-sm font-light leading-7 text-white/55">
                 Writing code too early can produce an impressive solution to
                 the wrong problem. The discovery process matters.
               </p>
@@ -331,7 +317,7 @@ export default function CustomSoftwarePage() {
                     {step.title}
                   </h3>
 
-                  <p className="text-[0.78rem] font-light leading-6 text-white/35">
+                  <p className="text-[0.78rem] font-light leading-6 text-white/55">
                     {step.text}
                   </p>
                 </article>
@@ -352,7 +338,7 @@ export default function CustomSoftwarePage() {
               <span className="text-gold">wasn&apos;t good enough.</span>
             </blockquote>
 
-            <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/40">
+            <p className="mt-8 max-w-2xl text-sm font-light leading-8 text-white/55">
               The first Hifz system started with a real classroom workflow and
               a problem that paper records were not solving well. That same
               principle informs how we think about bespoke technology for other
@@ -383,7 +369,7 @@ export default function CustomSoftwarePage() {
                 Describe the problem before worrying about the software.
               </h2>
 
-              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/38">
+              <p className="mt-5 max-w-xl text-sm font-light leading-7 text-white/55">
                 Tell us what your institution is trying to manage, how it works
                 today, and where the process is failing.
               </p>

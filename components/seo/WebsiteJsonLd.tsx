@@ -5,7 +5,7 @@ const website = {
 
   url: "https://alfirdaus.com.ng",
   name: "Alfirdaus Technologies",
-  description: "Technology built for Islamic education.",
+  description: "Premium software and digital experiences, built in Nigeria.",
 
   publisher: {
     "@id": "https://alfirdaus.com.ng/#organization",

@@ -88,10 +88,6 @@ export default function PrivacyPage() {
   return (
     <>
       <section className="relative overflow-hidden border-b border-white/[0.06] pt-20">
-        <div
-          className="pointer-events-none absolute left-[-14rem] top-[-12rem] size-[34rem] rounded-full bg-emerald/12 blur-[150px]"
-          aria-hidden="true"
-        />
 
         <div className="site-container relative py-24 md:py-32">
           <p className="eyebrow">Legal</p>
@@ -100,7 +96,7 @@ export default function PrivacyPage() {
             Privacy Policy
           </h1>
 
-          <p className="mt-6 text-sm font-light text-white/35">
+          <p className="mt-6 text-sm font-light text-white/55">
             Effective: 7 September 2026
           </p>
         </div>
@@ -131,7 +127,7 @@ export default function PrivacyPage() {
                     {section.content.map((paragraph) => (
                       <p
                         key={paragraph}
-                        className="text-sm font-light leading-7 text-white/40"
+                        className="text-sm font-light leading-7 text-white/55"
                       >
                         {paragraph}
                       </p>
@@ -146,7 +142,7 @@ export default function PrivacyPage() {
                 11. Contact
               </h2>
 
-              <p className="mt-5 text-sm font-light leading-7 text-white/40">
+              <p className="mt-5 text-sm font-light leading-7 text-white/55">
                 Questions about this policy can be directed to Alfirdaus
                 Technologies through our contact page.
               </p>

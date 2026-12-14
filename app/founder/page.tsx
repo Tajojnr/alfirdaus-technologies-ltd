@@ -12,7 +12,7 @@ import {
 
 const title = `${FOUNDER_NAME} | Founder & Software Developer`;
 const description =
-  "Muhammad Jauwad Tajuddeen is a Nigerian software developer and the founder of Alfirdaus Technologies Limited, building school management systems, Hifz software and premium websites.";
+  "Meet Muhammad Jauwad Tajuddeen, founder and lead software developer of Alfirdaus Technologies, building practical digital solutions in Nigeria.";
 
 export const metadata: Metadata = {
   title: { absolute: title },

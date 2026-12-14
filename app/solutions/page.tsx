@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Solutions for Islamic Schools",
   description:
-    "Explore Alfirdaus Technologies solutions for Qur'an memorization, teacher recruitment, JAMB preparation, school websites, custom software, and digital scholarship.",
+    "School management, Hifz software, JAMB prep, teacher recruitment, websites and custom software for schools, scholars and businesses.",
   alternates: {
     canonical: "/solutions",
   },

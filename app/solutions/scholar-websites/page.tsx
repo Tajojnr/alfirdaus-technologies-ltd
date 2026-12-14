@@ -19,7 +19,7 @@ const scholarWebsiteServiceSchema = {
 export const metadata: Metadata = {
   title: "Websites for Islamic Scholars, Professors & Educators",
   description:
-    "Professional websites for Islamic scholars, professors, researchers, and educators to organize publications, books, lectures, research, articles, and academic work.",
+    "Websites for professors, scholars and educators to organize and preserve publications, lectures, research and resources online.",
   alternates: {
     canonical: "/solutions/scholar-websites",
   },

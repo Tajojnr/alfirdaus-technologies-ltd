@@ -22,7 +22,7 @@ const customSoftwareServiceSchema = {
 export const metadata: Metadata = {
   title: "Custom Software for Islamic Schools & Institutions",
   description:
-    "Custom software development for Islamic schools and education institutions. Alfirdaus designs practical systems around your real workflows, records, reporting, and administration needs.",
+    "Custom software built around the way your school works. We design systems for processes that off-the-shelf software cannot handle.",
   alternates: {
     canonical: "/solutions/custom-software",
   },

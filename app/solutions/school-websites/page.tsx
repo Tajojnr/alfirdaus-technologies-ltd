@@ -23,7 +23,7 @@ const schoolWebsiteServiceSchema = {
 export const metadata: Metadata = {
   title: "Islamic School Website Design & Development",
   description:
-    "Professional websites for Islamic schools in Nigeria, designed to communicate your Qur'an programme, academics, admissions, identity, and community clearly online.",
+    "Professional websites for Islamic schools in Nigeria that present your Qur'an programme, academics, admissions and community clearly.",
   alternates: {
     canonical: "/solutions/school-websites",
   },
